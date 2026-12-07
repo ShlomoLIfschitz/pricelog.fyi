@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checked_at": "2026-12-07T00:30:11.669517+00:00",
+  "checked_at": "2026-12-07T06:13:06.038872+00:00",
   "destinations": {
     "LCA": {
       "name": "לרנקה",
@@ -12,7 +12,7 @@
         "OW": {
           "trip_name": "הלוך בלבד",
           "trip_name_en": "one way",
-          "observations": 3386,
+          "observations": 3392,
           "median": "59",
           "p10": "41",
           "median_text": "$59",
@@ -21,11 +21,11 @@
         "RT": {
           "trip_name": "הלוך־חזור",
           "trip_name_en": "round trip",
-          "observations": 8962,
+          "observations": 8968,
           "median": "102",
-          "p10": "66.1",
+          "p10": "66.7",
           "median_text": "$102",
-          "p10_text": "$66"
+          "p10_text": "$67"
         }
       }
     },
@@ -48,10 +48,10 @@
         "RT": {
           "trip_name": "הלוך־חזור",
           "trip_name_en": "round trip",
-          "observations": 2801,
-          "median": "139",
+          "observations": 2815,
+          "median": "138",
           "p10": "108",
-          "median_text": "$139",
+          "median_text": "$138",
           "p10_text": "$108"
         }
       }
@@ -75,7 +75,7 @@
         "RT": {
           "trip_name": "הלוך־חזור",
           "trip_name_en": "round trip",
-          "observations": 8616,
+          "observations": 8619,
           "median": "139",
           "p10": "115",
           "median_text": "$139",
@@ -174,8 +174,8 @@
         "OW": {
           "trip_name": "הלוך בלבד",
           "trip_name_en": "one way",
-          "observations": 1311,
-          "median": "168",
+          "observations": 1314,
+          "median": "167.5",
           "p10": "131",
           "median_text": "$168",
           "p10_text": "$131"
@@ -201,16 +201,16 @@
         "OW": {
           "trip_name": "הלוך בלבד",
           "trip_name_en": "one way",
-          "observations": 2665,
+          "observations": 2668,
           "median": "148",
-          "p10": "100.4",
+          "p10": "100.7",
           "median_text": "$148",
-          "p10_text": "$100"
+          "p10_text": "$101"
         },
         "RT": {
           "trip_name": "הלוך־חזור",
           "trip_name_en": "round trip",
-          "observations": 2343,
+          "observations": 2344,
           "median": "312",
           "p10": "215",
           "median_text": "$312",
@@ -228,7 +228,7 @@
         "OW": {
           "trip_name": "הלוך בלבד",
           "trip_name_en": "one way",
-          "observations": 9330,
+          "observations": 9333,
           "median": "123",
           "p10": "98",
           "median_text": "$123",
@@ -237,7 +237,7 @@
         "RT": {
           "trip_name": "הלוך־חזור",
           "trip_name_en": "round trip",
-          "observations": 10716,
+          "observations": 10720,
           "median": "230",
           "p10": "183",
           "median_text": "$230",
@@ -255,7 +255,7 @@
         "OW": {
           "trip_name": "הלוך בלבד",
           "trip_name_en": "one way",
-          "observations": 4266,
+          "observations": 4269,
           "median": "133",
           "p10": "100",
           "median_text": "$133",
@@ -282,7 +282,7 @@
         "OW": {
           "trip_name": "הלוך בלבד",
           "trip_name_en": "one way",
-          "observations": 7443,
+          "observations": 7447,
           "median": "115",
           "p10": "77",
           "median_text": "$115",
@@ -291,7 +291,7 @@
         "RT": {
           "trip_name": "הלוך־חזור",
           "trip_name_en": "round trip",
-          "observations": 7263,
+          "observations": 7267,
           "median": "246",
           "p10": "171",
           "median_text": "$246",
@@ -309,7 +309,7 @@
         "OW": {
           "trip_name": "הלוך בלבד",
           "trip_name_en": "one way",
-          "observations": 3228,
+          "observations": 3231,
           "median": "69",
           "p10": "62",
           "median_text": "$69",
@@ -318,7 +318,7 @@
         "RT": {
           "trip_name": "הלוך־חזור",
           "trip_name_en": "round trip",
-          "observations": 11319,
+          "observations": 11327,
           "median": "130",
           "p10": "113",
           "median_text": "$130",
@@ -336,7 +336,7 @@
         "OW": {
           "trip_name": "הלוך בלבד",
           "trip_name_en": "one way",
-          "observations": 3124,
+          "observations": 3125,
           "median": "72",
           "p10": "62",
           "median_text": "$72",
@@ -345,7 +345,7 @@
         "RT": {
           "trip_name": "הלוך־חזור",
           "trip_name_en": "round trip",
-          "observations": 8140,
+          "observations": 8145,
           "median": "138",
           "p10": "115",
           "median_text": "$138",
@@ -372,7 +372,7 @@
         "RT": {
           "trip_name": "הלוך־חזור",
           "trip_name_en": "round trip",
-          "observations": 2803,
+          "observations": 2809,
           "median": "108",
           "p10": "93",
           "median_text": "$108",
@@ -399,7 +399,7 @@
         "RT": {
           "trip_name": "הלוך־חזור",
           "trip_name_en": "round trip",
-          "observations": 3220,
+          "observations": 3223,
           "median": "172",
           "p10": "118",
           "median_text": "$172",
@@ -417,7 +417,7 @@
         "OW": {
           "trip_name": "הלוך בלבד",
           "trip_name_en": "one way",
-          "observations": 727,
+          "observations": 728,
           "median": "84",
           "p10": "45",
           "median_text": "$84",
@@ -444,7 +444,7 @@
         "OW": {
           "trip_name": "הלוך בלבד",
           "trip_name_en": "one way",
-          "observations": 2047,
+          "observations": 2049,
           "median": "105",
           "p10": "81",
           "median_text": "$105",
@@ -453,7 +453,7 @@
         "RT": {
           "trip_name": "הלוך־חזור",
           "trip_name_en": "round trip",
-          "observations": 3705,
+          "observations": 3709,
           "median": "248",
           "p10": "195",
           "median_text": "$248",
@@ -498,7 +498,7 @@
         "OW": {
           "trip_name": "הלוך בלבד",
           "trip_name_en": "one way",
-          "observations": 3177,
+          "observations": 3178,
           "median": "128",
           "p10": "97",
           "median_text": "$128",
@@ -507,8 +507,8 @@
         "RT": {
           "trip_name": "הלוך־חזור",
           "trip_name_en": "round trip",
-          "observations": 7468,
-          "median": "318",
+          "observations": 7476,
+          "median": "317.5",
           "p10": "223",
           "median_text": "$318",
           "p10_text": "$223"
@@ -534,11 +534,11 @@
         "RT": {
           "trip_name": "הלוך־חזור",
           "trip_name_en": "round trip",
-          "observations": 5215,
+          "observations": 5217,
           "median": "288",
-          "p10": "211.4",
+          "p10": "211.6",
           "median_text": "$288",
-          "p10_text": "$211"
+          "p10_text": "$212"
         }
       }
     },
@@ -552,7 +552,7 @@
         "OW": {
           "trip_name": "הלוך בלבד",
           "trip_name_en": "one way",
-          "observations": 1433,
+          "observations": 1434,
           "median": "138",
           "p10": "98",
           "median_text": "$138",
@@ -561,7 +561,7 @@
         "RT": {
           "trip_name": "הלוך־חזור",
           "trip_name_en": "round trip",
-          "observations": 3206,
+          "observations": 3209,
           "median": "357",
           "p10": "268",
           "median_text": "$357",
@@ -579,16 +579,16 @@
         "OW": {
           "trip_name": "הלוך בלבד",
           "trip_name_en": "one way",
-          "observations": 2356,
+          "observations": 2359,
           "median": "123",
-          "p10": "94",
+          "p10": "93.8",
           "median_text": "$123",
           "p10_text": "$94"
         },
         "RT": {
           "trip_name": "הלוך־חזור",
           "trip_name_en": "round trip",
-          "observations": 4424,
+          "observations": 4425,
           "median": "289",
           "p10": "229",
           "median_text": "$289",
@@ -615,7 +615,7 @@
         "RT": {
           "trip_name": "הלוך־חזור",
           "trip_name_en": "round trip",
-          "observations": 8865,
+          "observations": 8872,
           "median": "291",
           "p10": "214",
           "median_text": "$291",
@@ -633,7 +633,7 @@
         "OW": {
           "trip_name": "הלוך בלבד",
           "trip_name_en": "one way",
-          "observations": 2360,
+          "observations": 2361,
           "median": "83",
           "p10": "66",
           "median_text": "$83",
@@ -642,7 +642,7 @@
         "RT": {
           "trip_name": "הלוך־חזור",
           "trip_name_en": "round trip",
-          "observations": 9166,
+          "observations": 9190,
           "median": "166",
           "p10": "124",
           "median_text": "$166",
@@ -687,7 +687,7 @@
         "OW": {
           "trip_name": "הלוך בלבד",
           "trip_name_en": "one way",
-          "observations": 3788,
+          "observations": 3798,
           "median": "135",
           "p10": "113",
           "median_text": "$135",
@@ -696,7 +696,7 @@
         "RT": {
           "trip_name": "הלוך־חזור",
           "trip_name_en": "round trip",
-          "observations": 5334,
+          "observations": 5337,
           "median": "301",
           "p10": "216",
           "median_text": "$301",
@@ -714,7 +714,7 @@
         "OW": {
           "trip_name": "הלוך בלבד",
           "trip_name_en": "one way",
-          "observations": 1872,
+          "observations": 1874,
           "median": "248",
           "p10": "159",
           "median_text": "$248",
@@ -723,11 +723,11 @@
         "RT": {
           "trip_name": "הלוך־חזור",
           "trip_name_en": "round trip",
-          "observations": 2786,
+          "observations": 2787,
           "median": "480",
-          "p10": "312.5",
+          "p10": "312",
           "median_text": "$480",
-          "p10_text": "$313"
+          "p10_text": "$312"
         }
       }
     },
@@ -741,7 +741,7 @@
         "OW": {
           "trip_name": "הלוך בלבד",
           "trip_name_en": "one way",
-          "observations": 1600,
+          "observations": 1602,
           "median": "118",
           "p10": "77",
           "median_text": "$118",
@@ -750,10 +750,10 @@
         "RT": {
           "trip_name": "הלוך־חזור",
           "trip_name_en": "round trip",
-          "observations": 2709,
-          "median": "197",
+          "observations": 2724,
+          "median": "196",
           "p10": "137",
-          "median_text": "$197",
+          "median_text": "$196",
           "p10_text": "$137"
         }
       }
@@ -768,7 +768,7 @@
         "OW": {
           "trip_name": "הלוך בלבד",
           "trip_name_en": "one way",
-          "observations": 1187,
+          "observations": 1189,
           "median": "133",
           "p10": "93",
           "median_text": "$133",
@@ -777,7 +777,7 @@
         "RT": {
           "trip_name": "הלוך־חזור",
           "trip_name_en": "round trip",
-          "observations": 3030,
+          "observations": 3031,
           "median": "342",
           "p10": "266",
           "median_text": "$342",
@@ -804,7 +804,7 @@
         "RT": {
           "trip_name": "הלוך־חזור",
           "trip_name_en": "round trip",
-          "observations": 4554,
+          "observations": 4555,
           "median": "145",
           "p10": "133",
           "median_text": "$145",
@@ -822,7 +822,7 @@
         "OW": {
           "trip_name": "הלוך בלבד",
           "trip_name_en": "one way",
-          "observations": 1768,
+          "observations": 1770,
           "median": "108",
           "p10": "82",
           "median_text": "$108",
@@ -831,7 +831,7 @@
         "RT": {
           "trip_name": "הלוך־חזור",
           "trip_name_en": "round trip",
-          "observations": 3441,
+          "observations": 3456,
           "median": "217",
           "p10": "149",
           "median_text": "$217",
@@ -849,7 +849,7 @@
         "OW": {
           "trip_name": "הלוך בלבד",
           "trip_name_en": "one way",
-          "observations": 2335,
+          "observations": 2346,
           "median": "132",
           "p10": "89",
           "median_text": "$132",
@@ -858,7 +858,7 @@
         "RT": {
           "trip_name": "הלוך־חזור",
           "trip_name_en": "round trip",
-          "observations": 2396,
+          "observations": 2398,
           "median": "280",
           "p10": "213",
           "median_text": "$280",
@@ -876,17 +876,17 @@
         "OW": {
           "trip_name": "הלוך בלבד",
           "trip_name_en": "one way",
-          "observations": 1353,
+          "observations": 1354,
           "median": "95",
-          "p10": "70",
+          "p10": "69.3",
           "median_text": "$95",
-          "p10_text": "$70"
+          "p10_text": "$69"
         },
         "RT": {
           "trip_name": "הלוך־חזור",
           "trip_name_en": "round trip",
-          "observations": 3598,
-          "median": "166",
+          "observations": 3620,
+          "median": "165.5",
           "p10": "124",
           "median_text": "$166",
           "p10_text": "$124"
@@ -912,7 +912,7 @@
         "RT": {
           "trip_name": "הלוך־חזור",
           "trip_name_en": "round trip",
-          "observations": 3715,
+          "observations": 3721,
           "median": "865",
           "p10": "726",
           "median_text": "$865",
@@ -930,7 +930,7 @@
         "OW": {
           "trip_name": "הלוך בלבד",
           "trip_name_en": "one way",
-          "observations": 1543,
+          "observations": 1548,
           "median": "490",
           "p10": "412",
           "median_text": "$490",
@@ -939,7 +939,7 @@
         "RT": {
           "trip_name": "הלוך־חזור",
           "trip_name_en": "round trip",
-          "observations": 2780,
+          "observations": 2784,
           "median": "937",
           "p10": "758",
           "median_text": "$937",
@@ -966,7 +966,7 @@
         "RT": {
           "trip_name": "הלוך־חזור",
           "trip_name_en": "round trip",
-          "observations": 3797,
+          "observations": 3803,
           "median": "155",
           "p10": "119",
           "median_text": "$155",
@@ -993,7 +993,7 @@
         "RT": {
           "trip_name": "הלוך־חזור",
           "trip_name_en": "round trip",
-          "observations": 1601,
+          "observations": 1602,
           "median": "347",
           "p10": "247",
           "median_text": "$347",
@@ -1020,7 +1020,7 @@
         "RT": {
           "trip_name": "הלוך־חזור",
           "trip_name_en": "round trip",
-          "observations": 3027,
+          "observations": 3030,
           "median": "810",
           "p10": "716",
           "median_text": "$810",
@@ -1065,7 +1065,7 @@
         "OW": {
           "trip_name": "הלוך בלבד",
           "trip_name_en": "one way",
-          "observations": 1428,
+          "observations": 1429,
           "median": "285",
           "p10": "184",
           "median_text": "$285",
@@ -1074,7 +1074,7 @@
         "RT": {
           "trip_name": "הלוך־חזור",
           "trip_name_en": "round trip",
-          "observations": 1150,
+          "observations": 1151,
           "median": "601",
           "p10": "428",
           "median_text": "$601",
@@ -1092,9 +1092,9 @@
         "OW": {
           "trip_name": "הלוך בלבד",
           "trip_name_en": "one way",
-          "observations": 687,
+          "observations": 692,
           "median": "472",
-          "p10": "375.6",
+          "p10": "376",
           "median_text": "$472",
           "p10_text": "$376"
         },
@@ -1146,7 +1146,7 @@
         "OW": {
           "trip_name": "הלוך בלבד",
           "trip_name_en": "one way",
-          "observations": 787,
+          "observations": 788,
           "median": "162",
           "p10": "118",
           "median_text": "$162",
@@ -1155,7 +1155,7 @@
         "RT": {
           "trip_name": "הלוך־חזור",
           "trip_name_en": "round trip",
-          "observations": 1632,
+          "observations": 1633,
           "median": "366",
           "p10": "304",
           "median_text": "$366",
@@ -1209,7 +1209,7 @@
         "RT": {
           "trip_name": "הלוך־חזור",
           "trip_name_en": "round trip",
-          "observations": 2094,
+          "observations": 2095,
           "median": "198",
           "p10": "163",
           "median_text": "$198",
@@ -1236,7 +1236,7 @@
         "RT": {
           "trip_name": "הלוך־חזור",
           "trip_name_en": "round trip",
-          "observations": 1597,
+          "observations": 1607,
           "median": "153",
           "p10": "135",
           "median_text": "$153",
@@ -1263,7 +1263,7 @@
         "RT": {
           "trip_name": "הלוך־חזור",
           "trip_name_en": "round trip",
-          "observations": 1953,
+          "observations": 1965,
           "median": "113",
           "p10": "88",
           "median_text": "$113",
@@ -1281,7 +1281,7 @@
         "OW": {
           "trip_name": "הלוך בלבד",
           "trip_name_en": "one way",
-          "observations": 519,
+          "observations": 521,
           "median": "178",
           "p10": "115",
           "median_text": "$178",
@@ -1290,8 +1290,8 @@
         "RT": {
           "trip_name": "הלוך־חזור",
           "trip_name_en": "round trip",
-          "observations": 838,
-          "median": "405.5",
+          "observations": 839,
+          "median": "406",
           "p10": "326",
           "median_text": "$406",
           "p10_text": "$326"
@@ -1317,8 +1317,8 @@
         "RT": {
           "trip_name": "הלוך־חזור",
           "trip_name_en": "round trip",
-          "observations": 828,
-          "median": "801.5",
+          "observations": 829,
+          "median": "802",
           "p10": "608",
           "median_text": "$802",
           "p10_text": "$608"
@@ -1344,10 +1344,10 @@
         "RT": {
           "trip_name": "הלוך־חזור",
           "trip_name_en": "round trip",
-          "observations": 588,
-          "median": "251.5",
+          "observations": 589,
+          "median": "251",
           "p10": "164",
-          "median_text": "$252",
+          "median_text": "$251",
           "p10_text": "$164"
         }
       }
@@ -1389,10 +1389,10 @@
         "OW": {
           "trip_name": "הלוך בלבד",
           "trip_name_en": "one way",
-          "observations": 449,
-          "median": "129",
+          "observations": 450,
+          "median": "129.5",
           "p10": "97",
-          "median_text": "$129",
+          "median_text": "$130",
           "p10_text": "$97"
         },
         "RT": {
@@ -1443,19 +1443,19 @@
         "OW": {
           "trip_name": "הלוך בלבד",
           "trip_name_en": "one way",
-          "observations": 340,
-          "median": "472",
-          "p10": "367.9",
-          "median_text": "$472",
+          "observations": 341,
+          "median": "473",
+          "p10": "368",
+          "median_text": "$473",
           "p10_text": "$368"
         },
         "RT": {
           "trip_name": "הלוך־חזור",
           "trip_name_en": "round trip",
-          "observations": 633,
-          "median": "915",
+          "observations": 634,
+          "median": "915.5",
           "p10": "800",
-          "median_text": "$915",
+          "median_text": "$916",
           "p10_text": "$800"
         }
       }
@@ -1524,20 +1524,20 @@
         "OW": {
           "trip_name": "הלוך בלבד",
           "trip_name_en": "one way",
-          "observations": 728,
+          "observations": 729,
           "median": "837",
-          "p10": "683.4",
+          "p10": "683.6",
           "median_text": "$837",
-          "p10_text": "$683"
+          "p10_text": "$684"
         },
         "RT": {
           "trip_name": "הלוך־חזור",
           "trip_name_en": "round trip",
-          "observations": 543,
-          "median": "1442",
-          "p10": "1265.6",
-          "median_text": "$1,442",
-          "p10_text": "$1,266"
+          "observations": 546,
+          "median": "1438.5",
+          "p10": "1266.5",
+          "median_text": "$1,439",
+          "p10_text": "$1,267"
         }
       }
     },
@@ -1632,8 +1632,8 @@
         "OW": {
           "trip_name": "הלוך בלבד",
           "trip_name_en": "one way",
-          "observations": 362,
-          "median": "141.5",
+          "observations": 363,
+          "median": "142",
           "p10": "102",
           "median_text": "$142",
           "p10_text": "$102"
@@ -1641,7 +1641,7 @@
         "RT": {
           "trip_name": "הלוך־חזור",
           "trip_name_en": "round trip",
-          "observations": 523,
+          "observations": 524,
           "median": "312",
           "p10": "232",
           "median_text": "$312",
@@ -1686,7 +1686,7 @@
         "OW": {
           "trip_name": "הלוך בלבד",
           "trip_name_en": "one way",
-          "observations": 478,
+          "observations": 482,
           "median": "121",
           "p10": "97",
           "median_text": "$121",
@@ -1695,10 +1695,10 @@
         "RT": {
           "trip_name": "הלוך־חזור",
           "trip_name_en": "round trip",
-          "observations": 621,
-          "median": "327",
+          "observations": 624,
+          "median": "327.5",
           "p10": "232",
-          "median_text": "$327",
+          "median_text": "$328",
           "p10_text": "$232"
         }
       }
@@ -1875,8 +1875,8 @@
         "OW": {
           "trip_name": "הלוך בלבד",
           "trip_name_en": "one way",
-          "observations": 239,
-          "median": "122",
+          "observations": 240,
+          "median": "121.5",
           "p10": "91",
           "median_text": "$122",
           "p10_text": "$91"
@@ -1884,10 +1884,10 @@
         "RT": {
           "trip_name": "הלוך־חזור",
           "trip_name_en": "round trip",
-          "observations": 455,
-          "median": "270",
+          "observations": 457,
+          "median": "269",
           "p10": "151",
-          "median_text": "$270",
+          "median_text": "$269",
           "p10_text": "$151"
         }
       }

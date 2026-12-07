@@ -78,7 +78,7 @@
 <main id="main">
 
 <header class="list-head">
-  <div class="collage" aria-hidden="true"><img src="/img/dest/tia-800.webp" srcset="/img/dest/tia-800.webp 800w, /img/dest/tia-1280.webp 1280w, /img/dest/tia-1920.webp 1920w" sizes="300px" alt="" loading="lazy"><img src="/img/dest/lys-800.webp" srcset="/img/dest/lys-800.webp 800w, /img/dest/lys-1280.webp 1280w, /img/dest/lys-1920.webp 1920w" sizes="300px" alt="" loading="lazy"><img src="/img/dest/bak-800.webp" srcset="/img/dest/bak-800.webp 800w, /img/dest/bak-1280.webp 1280w, /img/dest/bak-1920.webp 1920w" sizes="300px" alt="" loading="lazy"><img src="/img/dest/vie-800.webp" srcset="/img/dest/vie-800.webp 800w, /img/dest/vie-1280.webp 1280w, /img/dest/vie-1920.webp 1920w" sizes="300px" alt="" loading="lazy"><img src="/img/dest/nap-800.webp" srcset="/img/dest/nap-800.webp 800w, /img/dest/nap-1280.webp 1280w, /img/dest/nap-1920.webp 1920w" sizes="300px" alt="" loading="lazy"></div>
+  <div class="collage" aria-hidden="true"><img src="/img/dest/vie-800.webp" srcset="/img/dest/vie-800.webp 800w, /img/dest/vie-1280.webp 1280w, /img/dest/vie-1920.webp 1920w" sizes="300px" alt="" loading="lazy"><img src="/img/dest/rix-800.webp" srcset="/img/dest/rix-800.webp 800w, /img/dest/rix-1280.webp 1280w, /img/dest/rix-1920.webp 1920w" sizes="300px" alt="" loading="lazy"><img src="/img/dest/bus-800.webp" srcset="/img/dest/bus-800.webp 800w, /img/dest/bus-1280.webp 1280w, /img/dest/bus-1920.webp 1920w" sizes="300px" alt="" loading="lazy"><img src="/img/dest/tia-800.webp" srcset="/img/dest/tia-800.webp 800w, /img/dest/tia-1280.webp 1280w, /img/dest/tia-1920.webp 1920w" sizes="300px" alt="" loading="lazy"><img src="/img/dest/lys-800.webp" srcset="/img/dest/lys-800.webp 800w, /img/dest/lys-1280.webp 1280w, /img/dest/lys-1920.webp 1920w" sizes="300px" alt="" loading="lazy"></div>
   <p class="eyebrow">טיסות שנמצאו · מתל אביב</p>
   <h1>כל הטיסות שנמצאו</h1>
   <p>טיסות מתל אביב שהמחיר שלהן נמוך לפחות ב־<span class="num" dir="ltr">40%</span> מהחציון של
@@ -89,15 +89,46 @@
 <form class="filters wrap" aria-label="סינון">
   <fieldset>
     <legend>סוג הטיסה</legend>
-    <input type="radio" name="trip" id="f-all" checked><label for="f-all">הכול · <span class="num" dir="ltr">765</span></label>
-    <input type="radio" name="trip" id="f-rt"><label for="f-rt">הלוך־חזור · <span class="num" dir="ltr">496</span></label>
-    <input type="radio" name="trip" id="f-ow"><label for="f-ow">הלוך בלבד · <span class="num" dir="ltr">269</span></label>
+    <input type="radio" name="trip" id="f-all" checked><label for="f-all">הכול · <span class="num" dir="ltr">768</span></label>
+    <input type="radio" name="trip" id="f-rt"><label for="f-rt">הלוך־חזור · <span class="num" dir="ltr">498</span></label>
+    <input type="radio" name="trip" id="f-ow"><label for="f-ow">הלוך בלבד · <span class="num" dir="ltr">270</span></label>
   </fieldset>
 </form>
 
 <section class="day wrap" aria-labelledby="today-h">
-  <div class="day-head"><h2 id="today-h">היום, <time datetime="2026-12-07"><span class="num" dir="ltr">7.12.2026</span></time></h2></div>
-  <p class="empty">היום עוד לא פורסמה טיסה.</p>
+  <div class="day-head"><h2 id="today-h">היום, <time datetime="2026-12-07"><span class="num" dir="ltr">7.12.2026</span></time></h2><span><span class="num" dir="ltr">3</span> טיסות</span></div>
+  <ul class="cards cards--index">
+    <li class="card" data-trip="RT">
+      <div class="card-media"><img src="/img/dest/vie-800.webp" srcset="/img/dest/vie-800.webp 800w, /img/dest/vie-1280.webp 1280w, /img/dest/vie-1920.webp 1920w" sizes="(max-width: 640px) 300px, 384px" alt="" loading="lazy">
+        <div class="card-top"><span class="badge"><b dir="ltr">51%</b>מתחת לחציון</span><span class="pill">אין מחיר חדש יותר</span></div>
+        <div><h3 class="card-city"><a class="card-link" href="/he/flights/20261207_VIE_RT/">וינה</a></h3><p class="card-country">אוסטריה · הלוך־חזור</p></div>
+      </div>
+      <div class="card-body">
+        <p class="card-dates"><span class="stops">עצירה אחת</span><span aria-hidden="true">·</span><span class="num" dir="ltr">7.2 – 14.2.2027</span></p>
+        <div class="card-price"><div><strong class="num" dir="ltr">$168</strong><small>מחיר חציוני <span class="num" dir="ltr">$342</span> · מתוך <span class="num" dir="ltr">3,031</span> מחירים</small></div><span class="card-go" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>לפרטי הטיסה וההשוואה</span></div>
+      </div>
+    </li>
+    <li class="card" data-trip="OW">
+      <div class="card-media"><img src="/img/dest/rix-800.webp" srcset="/img/dest/rix-800.webp 800w, /img/dest/rix-1280.webp 1280w, /img/dest/rix-1920.webp 1920w" sizes="(max-width: 640px) 300px, 384px" alt="" loading="lazy">
+        <div class="card-top"><span class="badge"><b dir="ltr">49%</b>מתחת לחציון</span><span class="pill">אין מחיר חדש יותר</span></div>
+        <div><h3 class="card-city"><a class="card-link" href="/he/flights/20261207_RIX_OW/">ריגה</a></h3><p class="card-country">לטביה · הלוך בלבד</p></div>
+      </div>
+      <div class="card-body">
+        <p class="card-dates"><span class="stops">עצירה אחת</span><span aria-hidden="true">·</span><span class="num" dir="ltr">8.1.2027</span></p>
+        <div class="card-price"><div><strong class="num" dir="ltr">$90</strong><small>מחיר חציוני <span class="num" dir="ltr">$178</span> · מתוך <span class="num" dir="ltr">521</span> מחירים</small></div><span class="card-go" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>לפרטי הטיסה וההשוואה</span></div>
+      </div>
+    </li>
+    <li class="card" data-trip="RT">
+      <div class="card-media"><img src="/img/dest/bus-800.webp" srcset="/img/dest/bus-800.webp 800w, /img/dest/bus-1280.webp 1280w, /img/dest/bus-1920.webp 1920w" sizes="(max-width: 640px) 300px, 384px" alt="" loading="lazy">
+        <div class="card-top"><span class="badge"><b dir="ltr">49%</b>מתחת לחציון</span><span class="pill">אין מחיר חדש יותר</span></div>
+        <div><h3 class="card-city"><a class="card-link" href="/he/flights/20261207_BUS_RT/">בטומי</a></h3><p class="card-country">גאורגיה · הלוך־חזור</p></div>
+      </div>
+      <div class="card-body">
+        <p class="card-dates"><span class="stops">ישירה</span><span aria-hidden="true">·</span><span class="num" dir="ltr">15.1 – 22.1.2027</span></p>
+        <div class="card-price"><div><strong class="num" dir="ltr">$164</strong><small>מחיר חציוני <span class="num" dir="ltr">$322</span> · מתוך <span class="num" dir="ltr">6,965</span> מחירים</small></div><span class="card-go" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>לפרטי הטיסה וההשוואה</span></div>
+      </div>
+    </li>
+  </ul>
 </section>
 
 <section class="day wrap deal-archive" aria-labelledby="archive-h">
@@ -107,7 +138,7 @@
       <li class="archive-row" data-trip="RT">
         <strong class="num" dir="ltr">$138</strong>
         <div><b><a href="/he/flights/20261206_TIA_RT/">טירנה, הלוך־חזור</a></b><small><time datetime="2027-01-03"><span class="num" dir="ltr">3.1.2027</span></time> – <time datetime="2027-01-07"><span class="num" dir="ltr">7.1.2027</span></time> · <span class="num" dir="ltr">45%</span> מתחת לחציון</small></div>
-        <span class="pill">אין מחיר חדש יותר</span>
+        <span class="pill pill--rose">המחיר עלה מאז</span>
         <img src="/img/dest/tia-800.webp" srcset="/img/dest/tia-800.webp 800w, /img/dest/tia-1280.webp 1280w, /img/dest/tia-1920.webp 1920w" sizes="72px" alt="" loading="lazy">
       </li>
       <li class="archive-row" data-trip="RT">
@@ -404,7 +435,7 @@
       <li class="archive-row" data-trip="RT">
         <strong class="num" dir="ltr">$119</strong>
         <div><b><a href="/he/flights/20261203_VNO_RT/">וילנה, הלוך־חזור</a></b><small><time datetime="2027-01-19"><span class="num" dir="ltr">19.1.2027</span></time> – <time datetime="2027-01-24"><span class="num" dir="ltr">24.1.2027</span></time> · <span class="num" dir="ltr">41%</span> מתחת לחציון</small></div>
-        <span class="pill pill--rose">המחיר עלה מאז</span>
+        <span class="pill">נמצא שוב במחיר דומה</span>
         <img src="/img/dest/vno-800.webp" srcset="/img/dest/vno-800.webp 800w, /img/dest/vno-1280.webp 1280w, /img/dest/vno-1920.webp 1920w" sizes="72px" alt="" loading="lazy">
       </li>
       <li class="archive-row" data-trip="RT">
@@ -1037,7 +1068,7 @@
       <li class="archive-row" data-trip="RT">
         <strong class="num" dir="ltr">$122</strong>
         <div><b><a href="/he/flights/20261126_VNO_RT/">וילנה, הלוך־חזור</a></b><small><time datetime="2027-01-26"><span class="num" dir="ltr">26.1.2027</span></time> – <time datetime="2027-02-07"><span class="num" dir="ltr">7.2.2027</span></time> · <span class="num" dir="ltr">42%</span> מתחת לחציון</small></div>
-        <span class="pill">נמצא שוב במחיר דומה</span>
+        <span class="pill pill--rose">המחיר עלה מאז</span>
         <img src="/img/dest/vno-800.webp" srcset="/img/dest/vno-800.webp 800w, /img/dest/vno-1280.webp 1280w, /img/dest/vno-1920.webp 1920w" sizes="72px" alt="" loading="lazy">
       </li>
       <li class="archive-row" data-trip="RT">
@@ -1061,7 +1092,7 @@
       <li class="archive-row" data-trip="RT">
         <strong class="num" dir="ltr">$85</strong>
         <div><b><a href="/he/flights/20261126_PFO_RT/">פאפוס, הלוך־חזור</a></b><small><time datetime="2027-01-22"><span class="num" dir="ltr">22.1.2027</span></time> – <time datetime="2027-01-25"><span class="num" dir="ltr">25.1.2027</span></time> · <span class="num" dir="ltr">46%</span> מתחת לחציון</small></div>
-        <span class="pill pill--rose">המחיר עלה מאז</span>
+        <span class="pill">נמצא שוב במחיר דומה</span>
         <img src="/img/dest/pfo-800.webp" srcset="/img/dest/pfo-800.webp 800w, /img/dest/pfo-1280.webp 1280w, /img/dest/pfo-1920.webp 1920w" sizes="72px" alt="" loading="lazy">
       </li>
       <li class="archive-row" data-trip="OW">
