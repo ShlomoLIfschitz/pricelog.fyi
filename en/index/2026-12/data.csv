@@ -1,0 +1,819 @@
+﻿month,code,destination,region,trip_type,flight,trip_length,prices,median,lowest_10_percent,median_distance_km,currency
+2026-12,LCA,Larnaca,Europe,Round trip,All,All,3353,84.00,67.00,340,USD
+2026-12,LCA,Larnaca,Europe,Round trip,All,2–4 nights,1933,84.00,67.00,340,USD
+2026-12,LCA,Larnaca,Europe,Round trip,All,5–9 nights,1134,78.00,66.00,340,USD
+2026-12,LCA,Larnaca,Europe,Round trip,All,10+ nights,122,,,340,USD
+2026-12,LCA,Larnaca,Europe,Round trip,Direct,All,3171,83.00,66.00,340,USD
+2026-12,LCA,Larnaca,Europe,Round trip,Direct,2–4 nights,1816,83.00,67.00,340,USD
+2026-12,LCA,Larnaca,Europe,Round trip,Direct,5–9 nights,1100,78.00,65.00,340,USD
+2026-12,LCA,Larnaca,Europe,Round trip,Direct,10+ nights,119,,,340,USD
+2026-12,LCA,Larnaca,Europe,Round trip,With stops,All,182,,,340,USD
+2026-12,LCA,Larnaca,Europe,Round trip,With stops,2–4 nights,117,,,340,USD
+2026-12,LCA,Larnaca,Europe,Round trip,With stops,5–9 nights,34,,,340,USD
+2026-12,LCA,Larnaca,Europe,Round trip,With stops,10+ nights,3,,,340,USD
+2026-12,LCA,Larnaca,Europe,One way,All,All,887,61.00,40.00,340,USD
+2026-12,LCA,Larnaca,Europe,One way,Direct,All,861,59.00,40.00,340,USD
+2026-12,LCA,Larnaca,Europe,One way,With stops,All,26,,,340,USD
+2026-12,CTA,Catania,Europe,Round trip,All,All,1653,91.00,78.00,1904,USD
+2026-12,CTA,Catania,Europe,Round trip,All,2–4 nights,911,91.00,78.00,1904,USD
+2026-12,CTA,Catania,Europe,Round trip,All,5–9 nights,703,91.00,78.00,1904,USD
+2026-12,CTA,Catania,Europe,Round trip,All,10+ nights,32,,,1904,USD
+2026-12,CTA,Catania,Europe,Round trip,Direct,All,1462,88.00,78.00,1904,USD
+2026-12,CTA,Catania,Europe,Round trip,Direct,2–4 nights,793,87.00,78.00,1904,USD
+2026-12,CTA,Catania,Europe,Round trip,Direct,5–9 nights,652,90.00,77.00,1904,USD
+2026-12,CTA,Catania,Europe,Round trip,Direct,10+ nights,17,,,1904,USD
+2026-12,CTA,Catania,Europe,Round trip,With stops,All,191,,,1904,USD
+2026-12,CTA,Catania,Europe,Round trip,With stops,2–4 nights,118,,,1904,USD
+2026-12,CTA,Catania,Europe,Round trip,With stops,5–9 nights,51,,,1904,USD
+2026-12,CTA,Catania,Europe,Round trip,With stops,10+ nights,15,,,1904,USD
+2026-12,CTA,Catania,Europe,One way,All,All,143,,,1904,USD
+2026-12,CTA,Catania,Europe,One way,Direct,All,91,,,1904,USD
+2026-12,CTA,Catania,Europe,One way,With stops,All,52,,,1904,USD
+2026-12,NAP,Naples,Europe,Round trip,All,All,1889,96.00,77.00,2081,USD
+2026-12,NAP,Naples,Europe,Round trip,All,2–4 nights,538,104.00,82.00,2081,USD
+2026-12,NAP,Naples,Europe,Round trip,All,5–9 nights,1306,93.00,75.00,2081,USD
+2026-12,NAP,Naples,Europe,Round trip,All,10+ nights,36,,,2081,USD
+2026-12,NAP,Naples,Europe,Round trip,Direct,All,1538,91.00,75.00,2081,USD
+2026-12,NAP,Naples,Europe,Round trip,Direct,2–4 nights,398,97.00,81.00,2081,USD
+2026-12,NAP,Naples,Europe,Round trip,Direct,5–9 nights,1120,89.00,74.00,2081,USD
+2026-12,NAP,Naples,Europe,Round trip,Direct,10+ nights,20,,,2081,USD
+2026-12,NAP,Naples,Europe,Round trip,With stops,All,351,164.00,115.00,2081,USD
+2026-12,NAP,Naples,Europe,Round trip,With stops,2–4 nights,140,,,2081,USD
+2026-12,NAP,Naples,Europe,Round trip,With stops,5–9 nights,186,,,2081,USD
+2026-12,NAP,Naples,Europe,Round trip,With stops,10+ nights,16,,,2081,USD
+2026-12,NAP,Naples,Europe,One way,All,All,195,,,2081,USD
+2026-12,NAP,Naples,Europe,One way,Direct,All,126,,,2081,USD
+2026-12,NAP,Naples,Europe,One way,With stops,All,69,,,2081,USD
+2026-12,PMO,Palermo,Europe,Round trip,All,All,1710,98.50,80.00,2066,USD
+2026-12,PMO,Palermo,Europe,Round trip,All,2–4 nights,522,104.00,83.00,2066,USD
+2026-12,PMO,Palermo,Europe,Round trip,All,5–9 nights,1144,96.50,80.00,2066,USD
+2026-12,PMO,Palermo,Europe,Round trip,All,10+ nights,35,,,2066,USD
+2026-12,PMO,Palermo,Europe,Round trip,Direct,All,1405,93.00,79.00,2066,USD
+2026-12,PMO,Palermo,Europe,Round trip,Direct,2–4 nights,402,94.50,80.00,2066,USD
+2026-12,PMO,Palermo,Europe,Round trip,Direct,5–9 nights,990,93.00,79.00,2066,USD
+2026-12,PMO,Palermo,Europe,Round trip,Direct,10+ nights,13,,,2066,USD
+2026-12,PMO,Palermo,Europe,Round trip,With stops,All,305,181.00,120.00,2066,USD
+2026-12,PMO,Palermo,Europe,Round trip,With stops,2–4 nights,120,,,2066,USD
+2026-12,PMO,Palermo,Europe,Round trip,With stops,5–9 nights,154,,,2066,USD
+2026-12,PMO,Palermo,Europe,Round trip,With stops,10+ nights,22,,,2066,USD
+2026-12,PMO,Palermo,Europe,One way,All,All,212,61.00,41.00,2066,USD
+2026-12,PMO,Palermo,Europe,One way,Direct,All,133,,,2066,USD
+2026-12,PMO,Palermo,Europe,One way,With stops,All,79,,,2066,USD
+2026-12,ROM,Rome,Europe,Round trip,All,All,4151,117.00,106.00,2277,USD
+2026-12,ROM,Rome,Europe,Round trip,All,2–4 nights,1922,118.00,107.00,2277,USD
+2026-12,ROM,Rome,Europe,Round trip,All,5–9 nights,2007,115.00,104.00,2277,USD
+2026-12,ROM,Rome,Europe,Round trip,All,10+ nights,174,,,2277,USD
+2026-12,ROM,Rome,Europe,Round trip,Direct,All,3614,115.00,105.00,2277,USD
+2026-12,ROM,Rome,Europe,Round trip,Direct,2–4 nights,1689,116.00,106.00,2277,USD
+2026-12,ROM,Rome,Europe,Round trip,Direct,5–9 nights,1772,114.00,103.00,2277,USD
+2026-12,ROM,Rome,Europe,Round trip,Direct,10+ nights,127,,,2277,USD
+2026-12,ROM,Rome,Europe,Round trip,With stops,All,537,235.00,169.60,2277,USD
+2026-12,ROM,Rome,Europe,Round trip,With stops,2–4 nights,233,235.00,168.00,2277,USD
+2026-12,ROM,Rome,Europe,Round trip,With stops,5–9 nights,235,231.00,172.00,2277,USD
+2026-12,ROM,Rome,Europe,Round trip,With stops,10+ nights,47,,,2277,USD
+2026-12,ROM,Rome,Europe,One way,All,All,1035,65.00,58.00,2277,USD
+2026-12,ROM,Rome,Europe,One way,Direct,All,910,62.00,57.00,2277,USD
+2026-12,ROM,Rome,Europe,One way,With stops,All,125,,,2277,USD
+2026-12,MIL,Milan,Europe,Round trip,All,All,3497,118.00,98.00,2706,USD
+2026-12,MIL,Milan,Europe,Round trip,All,2–4 nights,1118,135.00,102.00,2706,USD
+2026-12,MIL,Milan,Europe,Round trip,All,5–9 nights,2084,112.00,96.00,2706,USD
+2026-12,MIL,Milan,Europe,Round trip,All,10+ nights,238,134.50,105.70,2706,USD
+2026-12,MIL,Milan,Europe,Round trip,Direct,All,2724,111.00,97.00,2706,USD
+2026-12,MIL,Milan,Europe,Round trip,Direct,2–4 nights,761,118.00,100.00,2706,USD
+2026-12,MIL,Milan,Europe,Round trip,Direct,5–9 nights,1779,109.00,96.00,2706,USD
+2026-12,MIL,Milan,Europe,Round trip,Direct,10+ nights,159,,,2706,USD
+2026-12,MIL,Milan,Europe,Round trip,With stops,All,773,210.00,129.00,2706,USD
+2026-12,MIL,Milan,Europe,Round trip,With stops,2–4 nights,357,196.00,128.60,2706,USD
+2026-12,MIL,Milan,Europe,Round trip,With stops,5–9 nights,305,201.00,129.00,2706,USD
+2026-12,MIL,Milan,Europe,Round trip,With stops,10+ nights,79,,,2706,USD
+2026-12,MIL,Milan,Europe,One way,All,All,951,63.00,52.00,2706,USD
+2026-12,MIL,Milan,Europe,One way,Direct,All,755,61.00,51.00,2706,USD
+2026-12,MIL,Milan,Europe,One way,With stops,All,196,,,2706,USD
+2026-12,PFO,Paphos,Europe,Round trip,All,All,1540,124.00,109.00,373,USD
+2026-12,PFO,Paphos,Europe,Round trip,All,2–4 nights,831,124.00,112.00,373,USD
+2026-12,PFO,Paphos,Europe,Round trip,All,5–9 nights,671,121.00,107.00,373,USD
+2026-12,PFO,Paphos,Europe,Round trip,All,10+ nights,5,,,373,USD
+2026-12,PFO,Paphos,Europe,Round trip,Direct,All,1430,122.00,109.00,373,USD
+2026-12,PFO,Paphos,Europe,Round trip,Direct,2–4 nights,778,123.00,111.00,373,USD
+2026-12,PFO,Paphos,Europe,Round trip,Direct,5–9 nights,629,121.00,107.00,373,USD
+2026-12,PFO,Paphos,Europe,Round trip,Direct,10+ nights,5,,,373,USD
+2026-12,PFO,Paphos,Europe,Round trip,With stops,All,110,,,373,USD
+2026-12,PFO,Paphos,Europe,Round trip,With stops,2–4 nights,53,,,373,USD
+2026-12,PFO,Paphos,Europe,Round trip,With stops,5–9 nights,42,,,373,USD
+2026-12,PFO,Paphos,Europe,One way,All,All,239,96.00,60.00,373,USD
+2026-12,PFO,Paphos,Europe,One way,Direct,All,167,,,373,USD
+2026-12,PFO,Paphos,Europe,One way,With stops,All,72,,,373,USD
+2026-12,VCE,Venice,Europe,Round trip,All,All,1437,125.00,107.00,2449,USD
+2026-12,VCE,Venice,Europe,Round trip,All,2–4 nights,677,126.00,107.00,2449,USD
+2026-12,VCE,Venice,Europe,Round trip,All,5–9 nights,712,122.00,106.00,2449,USD
+2026-12,VCE,Venice,Europe,Round trip,All,10+ nights,31,,,2449,USD
+2026-12,VCE,Venice,Europe,Round trip,Direct,All,904,116.00,104.00,2449,USD
+2026-12,VCE,Venice,Europe,Round trip,Direct,2–4 nights,409,117.00,104.00,2449,USD
+2026-12,VCE,Venice,Europe,Round trip,Direct,5–9 nights,486,115.00,103.00,2449,USD
+2026-12,VCE,Venice,Europe,Round trip,Direct,10+ nights,9,,,2449,USD
+2026-12,VCE,Venice,Europe,Round trip,With stops,All,533,213.00,138.00,2449,USD
+2026-12,VCE,Venice,Europe,Round trip,With stops,2–4 nights,268,214.50,141.10,2449,USD
+2026-12,VCE,Venice,Europe,Round trip,With stops,5–9 nights,226,200.50,135.00,2449,USD
+2026-12,VCE,Venice,Europe,Round trip,With stops,10+ nights,22,,,2449,USD
+2026-12,VCE,Venice,Europe,One way,All,All,384,81.50,59.00,2449,USD
+2026-12,VCE,Venice,Europe,One way,Direct,All,161,,,2449,USD
+2026-12,VCE,Venice,Europe,One way,With stops,All,223,106.00,66.00,2449,USD
+2026-12,ATH,Athens,Europe,Round trip,All,All,3130,128.00,112.00,1192,USD
+2026-12,ATH,Athens,Europe,Round trip,All,2–4 nights,1744,129.00,114.00,1192,USD
+2026-12,ATH,Athens,Europe,Round trip,All,5–9 nights,1210,124.00,109.00,1192,USD
+2026-12,ATH,Athens,Europe,Round trip,All,10+ nights,116,,,1192,USD
+2026-12,ATH,Athens,Europe,Round trip,Direct,All,2904,126.00,112.00,1192,USD
+2026-12,ATH,Athens,Europe,Round trip,Direct,2–4 nights,1611,128.00,114.00,1192,USD
+2026-12,ATH,Athens,Europe,Round trip,Direct,5–9 nights,1155,123.00,109.00,1192,USD
+2026-12,ATH,Athens,Europe,Round trip,Direct,10+ nights,102,,,1192,USD
+2026-12,ATH,Athens,Europe,Round trip,With stops,All,226,253.00,155.50,1192,USD
+2026-12,ATH,Athens,Europe,Round trip,With stops,2–4 nights,133,,,1192,USD
+2026-12,ATH,Athens,Europe,Round trip,With stops,5–9 nights,55,,,1192,USD
+2026-12,ATH,Athens,Europe,Round trip,With stops,10+ nights,14,,,1192,USD
+2026-12,ATH,Athens,Europe,One way,All,All,555,82.00,63.00,1192,USD
+2026-12,ATH,Athens,Europe,One way,Direct,All,458,77.00,62.00,1192,USD
+2026-12,ATH,Athens,Europe,One way,With stops,All,97,,,1192,USD
+2026-12,BUD,Budapest,Europe,Round trip,All,All,3793,128.00,112.00,2165,USD
+2026-12,BUD,Budapest,Europe,Round trip,All,2–4 nights,1737,129.00,115.00,2165,USD
+2026-12,BUD,Budapest,Europe,Round trip,All,5–9 nights,1815,124.00,110.00,2165,USD
+2026-12,BUD,Budapest,Europe,Round trip,All,10+ nights,166,,,2165,USD
+2026-12,BUD,Budapest,Europe,Round trip,Direct,All,3167,124.00,111.00,2165,USD
+2026-12,BUD,Budapest,Europe,Round trip,Direct,2–4 nights,1449,126.00,112.00,2165,USD
+2026-12,BUD,Budapest,Europe,Round trip,Direct,5–9 nights,1574,123.00,109.00,2165,USD
+2026-12,BUD,Budapest,Europe,Round trip,Direct,10+ nights,112,,,2165,USD
+2026-12,BUD,Budapest,Europe,Round trip,With stops,All,626,232.00,154.00,2165,USD
+2026-12,BUD,Budapest,Europe,Round trip,With stops,2–4 nights,288,224.50,149.70,2165,USD
+2026-12,BUD,Budapest,Europe,Round trip,With stops,5–9 nights,241,234.00,149.00,2165,USD
+2026-12,BUD,Budapest,Europe,Round trip,With stops,10+ nights,54,,,2165,USD
+2026-12,BUD,Budapest,Europe,One way,All,All,620,71.00,61.00,2165,USD
+2026-12,BUD,Budapest,Europe,One way,Direct,All,466,67.00,60.00,2165,USD
+2026-12,BUD,Budapest,Europe,One way,With stops,All,154,,,2165,USD
+2026-12,KRK,Krakow,Europe,Round trip,All,All,2593,129.00,111.00,2364,USD
+2026-12,KRK,Krakow,Europe,Round trip,All,2–4 nights,1159,129.00,113.00,2364,USD
+2026-12,KRK,Krakow,Europe,Round trip,All,5–9 nights,1281,128.00,109.00,2364,USD
+2026-12,KRK,Krakow,Europe,Round trip,All,10+ nights,122,,,2364,USD
+2026-12,KRK,Krakow,Europe,Round trip,Direct,All,1981,123.00,110.00,2364,USD
+2026-12,KRK,Krakow,Europe,Round trip,Direct,2–4 nights,922,123.00,112.00,2364,USD
+2026-12,KRK,Krakow,Europe,Round trip,Direct,5–9 nights,976,120.00,107.00,2364,USD
+2026-12,KRK,Krakow,Europe,Round trip,Direct,10+ nights,70,,,2364,USD
+2026-12,KRK,Krakow,Europe,Round trip,With stops,All,612,219.00,157.00,2364,USD
+2026-12,KRK,Krakow,Europe,Round trip,With stops,2–4 nights,237,230.00,158.00,2364,USD
+2026-12,KRK,Krakow,Europe,Round trip,With stops,5–9 nights,305,214.00,158.40,2364,USD
+2026-12,KRK,Krakow,Europe,Round trip,With stops,10+ nights,52,,,2364,USD
+2026-12,KRK,Krakow,Europe,One way,All,All,440,93.00,60.00,2364,USD
+2026-12,KRK,Krakow,Europe,One way,Direct,All,188,,,2364,USD
+2026-12,KRK,Krakow,Europe,One way,With stops,All,252,109.00,79.10,2364,USD
+2026-12,WAW,Warsaw,Europe,Round trip,All,All,2695,130.00,116.00,2508,USD
+2026-12,WAW,Warsaw,Europe,Round trip,All,2–4 nights,1145,134.00,120.00,2508,USD
+2026-12,WAW,Warsaw,Europe,Round trip,All,5–9 nights,1374,125.00,112.30,2508,USD
+2026-12,WAW,Warsaw,Europe,Round trip,All,10+ nights,113,,,2508,USD
+2026-12,WAW,Warsaw,Europe,Round trip,Direct,All,2074,126.00,114.00,2508,USD
+2026-12,WAW,Warsaw,Europe,Round trip,Direct,2–4 nights,835,130.00,118.00,2508,USD
+2026-12,WAW,Warsaw,Europe,Round trip,Direct,5–9 nights,1160,124.00,111.00,2508,USD
+2026-12,WAW,Warsaw,Europe,Round trip,Direct,10+ nights,57,,,2508,USD
+2026-12,WAW,Warsaw,Europe,Round trip,With stops,All,621,220.00,150.00,2508,USD
+2026-12,WAW,Warsaw,Europe,Round trip,With stops,2–4 nights,310,224.00,148.00,2508,USD
+2026-12,WAW,Warsaw,Europe,Round trip,With stops,5–9 nights,214,212.00,151.00,2508,USD
+2026-12,WAW,Warsaw,Europe,Round trip,With stops,10+ nights,56,,,2508,USD
+2026-12,WAW,Warsaw,Europe,One way,All,All,686,91.00,64.00,2508,USD
+2026-12,WAW,Warsaw,Europe,One way,Direct,All,326,69.00,62.00,2508,USD
+2026-12,WAW,Warsaw,Europe,One way,With stops,All,360,110.50,75.90,2508,USD
+2026-12,BTS,Bratislava,Europe,Round trip,All,All,1409,131.00,116.00,2331,USD
+2026-12,BTS,Bratislava,Europe,Round trip,All,2–4 nights,421,142.00,126.00,2331,USD
+2026-12,BTS,Bratislava,Europe,Round trip,All,5–9 nights,899,125.00,112.00,2331,USD
+2026-12,BTS,Bratislava,Europe,Round trip,All,10+ nights,84,,,2331,USD
+2026-12,BTS,Bratislava,Europe,Round trip,Direct,All,1126,126.00,114.00,2331,USD
+2026-12,BTS,Bratislava,Europe,Round trip,Direct,2–4 nights,309,136.00,125.00,2331,USD
+2026-12,BTS,Bratislava,Europe,Round trip,Direct,5–9 nights,757,123.00,111.00,2331,USD
+2026-12,BTS,Bratislava,Europe,Round trip,Direct,10+ nights,60,,,2331,USD
+2026-12,BTS,Bratislava,Europe,Round trip,With stops,All,283,177.00,137.00,2331,USD
+2026-12,BTS,Bratislava,Europe,Round trip,With stops,2–4 nights,112,,,2331,USD
+2026-12,BTS,Bratislava,Europe,Round trip,With stops,5–9 nights,142,,,2331,USD
+2026-12,BTS,Bratislava,Europe,Round trip,With stops,10+ nights,24,,,2331,USD
+2026-12,BTS,Bratislava,Europe,One way,All,All,210,74.00,64.00,2331,USD
+2026-12,BTS,Bratislava,Europe,One way,Direct,All,133,,,2331,USD
+2026-12,BTS,Bratislava,Europe,One way,With stops,All,77,,,2331,USD
+2026-12,BUH,Bucharest,Europe,Round trip,All,All,2890,137.00,125.00,1592,USD
+2026-12,BUH,Bucharest,Europe,Round trip,All,2–4 nights,1279,139.00,128.00,1592,USD
+2026-12,BUH,Bucharest,Europe,Round trip,All,5–9 nights,1511,135.00,122.00,1592,USD
+2026-12,BUH,Bucharest,Europe,Round trip,All,10+ nights,66,,,1592,USD
+2026-12,BUH,Bucharest,Europe,Round trip,Direct,All,2443,136.00,123.00,1592,USD
+2026-12,BUH,Bucharest,Europe,Round trip,Direct,2–4 nights,1050,137.00,125.90,1592,USD
+2026-12,BUH,Bucharest,Europe,Round trip,Direct,5–9 nights,1319,135.00,121.00,1592,USD
+2026-12,BUH,Bucharest,Europe,Round trip,Direct,10+ nights,54,,,1592,USD
+2026-12,BUH,Bucharest,Europe,Round trip,With stops,All,447,252.00,145.00,1592,USD
+2026-12,BUH,Bucharest,Europe,Round trip,With stops,2–4 nights,229,241.00,151.80,1592,USD
+2026-12,BUH,Bucharest,Europe,Round trip,With stops,5–9 nights,192,,,1592,USD
+2026-12,BUH,Bucharest,Europe,Round trip,With stops,10+ nights,12,,,1592,USD
+2026-12,BUH,Bucharest,Europe,One way,All,All,358,76.00,66.00,1592,USD
+2026-12,BUH,Bucharest,Europe,One way,Direct,All,254,73.00,65.00,1592,USD
+2026-12,BUH,Bucharest,Europe,One way,With stops,All,104,,,1592,USD
+2026-12,VNO,Vilnius,Europe,Round trip,All,All,1768,140.00,118.00,2628,USD
+2026-12,VNO,Vilnius,Europe,Round trip,All,2–4 nights,522,133.00,117.00,2628,USD
+2026-12,VNO,Vilnius,Europe,Round trip,All,5–9 nights,767,138.00,119.00,2628,USD
+2026-12,VNO,Vilnius,Europe,Round trip,All,10+ nights,451,183.00,117.00,2628,USD
+2026-12,VNO,Vilnius,Europe,Round trip,Direct,All,1208,130.00,116.00,2628,USD
+2026-12,VNO,Vilnius,Europe,Round trip,Direct,2–4 nights,406,126.00,116.00,2628,USD
+2026-12,VNO,Vilnius,Europe,Round trip,Direct,5–9 nights,558,132.00,117.00,2628,USD
+2026-12,VNO,Vilnius,Europe,Round trip,Direct,10+ nights,243,132.00,113.00,2628,USD
+2026-12,VNO,Vilnius,Europe,Round trip,With stops,All,560,284.00,177.90,2628,USD
+2026-12,VNO,Vilnius,Europe,Round trip,With stops,2–4 nights,116,,,2628,USD
+2026-12,VNO,Vilnius,Europe,Round trip,With stops,5–9 nights,209,228.00,173.00,2628,USD
+2026-12,VNO,Vilnius,Europe,Round trip,With stops,10+ nights,208,325.00,191.20,2628,USD
+2026-12,VNO,Vilnius,Europe,One way,All,All,660,104.00,64.00,2628,USD
+2026-12,VNO,Vilnius,Europe,One way,Direct,All,336,74.00,63.00,2628,USD
+2026-12,VNO,Vilnius,Europe,One way,With stops,All,324,148.00,93.00,2628,USD
+2026-12,SOF,Sofia,Europe,Round trip,All,All,1079,183.00,149.00,1558,USD
+2026-12,SOF,Sofia,Europe,Round trip,All,2–4 nights,415,188.00,157.00,1558,USD
+2026-12,SOF,Sofia,Europe,Round trip,All,5–9 nights,517,175.00,145.00,1558,USD
+2026-12,SOF,Sofia,Europe,Round trip,All,10+ nights,118,,,1558,USD
+2026-12,SOF,Sofia,Europe,Round trip,Direct,All,330,192.00,161.00,1558,USD
+2026-12,SOF,Sofia,Europe,Round trip,Direct,2–4 nights,152,,,1558,USD
+2026-12,SOF,Sofia,Europe,Round trip,Direct,5–9 nights,124,,,1558,USD
+2026-12,SOF,Sofia,Europe,Round trip,Direct,10+ nights,44,,,1558,USD
+2026-12,SOF,Sofia,Europe,Round trip,With stops,All,749,179.00,146.00,1558,USD
+2026-12,SOF,Sofia,Europe,Round trip,With stops,2–4 nights,263,188.00,151.20,1558,USD
+2026-12,SOF,Sofia,Europe,Round trip,With stops,5–9 nights,393,173.00,143.00,1558,USD
+2026-12,SOF,Sofia,Europe,Round trip,With stops,10+ nights,74,,,1558,USD
+2026-12,SOF,Sofia,Europe,One way,All,All,385,88.00,68.00,1558,USD
+2026-12,SOF,Sofia,Europe,One way,Direct,All,133,,,1558,USD
+2026-12,SOF,Sofia,Europe,One way,With stops,All,252,79.00,66.00,1558,USD
+2026-12,VAR,Varna,Europe,Round trip,All,All,266,200.50,118.00,1393,USD
+2026-12,VAR,Varna,Europe,Round trip,All,2–4 nights,37,,,1393,USD
+2026-12,VAR,Varna,Europe,Round trip,All,5–9 nights,183,,,1393,USD
+2026-12,VAR,Varna,Europe,Round trip,All,10+ nights,40,,,1393,USD
+2026-12,VAR,Varna,Europe,Round trip,Direct,All,162,,,1393,USD
+2026-12,VAR,Varna,Europe,Round trip,Direct,2–4 nights,10,,,1393,USD
+2026-12,VAR,Varna,Europe,Round trip,Direct,5–9 nights,138,,,1393,USD
+2026-12,VAR,Varna,Europe,Round trip,Direct,10+ nights,14,,,1393,USD
+2026-12,VAR,Varna,Europe,Round trip,With stops,All,104,,,1393,USD
+2026-12,VAR,Varna,Europe,Round trip,With stops,2–4 nights,27,,,1393,USD
+2026-12,VAR,Varna,Europe,Round trip,With stops,5–9 nights,45,,,1393,USD
+2026-12,VAR,Varna,Europe,Round trip,With stops,10+ nights,26,,,1393,USD
+2026-12,VAR,Varna,Europe,One way,All,All,109,,,1393,USD
+2026-12,VAR,Varna,Europe,One way,Direct,All,13,,,1393,USD
+2026-12,VAR,Varna,Europe,One way,With stops,All,96,,,1393,USD
+2026-12,LYS,Lyon,Europe,Round trip,All,All,233,203.00,143.00,2970,USD
+2026-12,LYS,Lyon,Europe,Round trip,All,2–4 nights,33,,,2970,USD
+2026-12,LYS,Lyon,Europe,Round trip,All,5–9 nights,149,,,2970,USD
+2026-12,LYS,Lyon,Europe,Round trip,All,10+ nights,49,,,2970,USD
+2026-12,LYS,Lyon,Europe,Round trip,Direct,All,105,,,2970,USD
+2026-12,LYS,Lyon,Europe,Round trip,Direct,2–4 nights,2,,,2970,USD
+2026-12,LYS,Lyon,Europe,Round trip,Direct,5–9 nights,64,,,2970,USD
+2026-12,LYS,Lyon,Europe,Round trip,Direct,10+ nights,39,,,2970,USD
+2026-12,LYS,Lyon,Europe,Round trip,With stops,All,128,,,2970,USD
+2026-12,LYS,Lyon,Europe,Round trip,With stops,2–4 nights,31,,,2970,USD
+2026-12,LYS,Lyon,Europe,Round trip,With stops,5–9 nights,85,,,2970,USD
+2026-12,LYS,Lyon,Europe,Round trip,With stops,10+ nights,10,,,2970,USD
+2026-12,LYS,Lyon,Europe,One way,All,All,116,,,2970,USD
+2026-12,LYS,Lyon,Europe,One way,Direct,All,44,,,2970,USD
+2026-12,LYS,Lyon,Europe,One way,With stops,All,72,,,2970,USD
+2026-12,TIA,Tirana,Europe,Round trip,All,All,285,210.00,150.40,1705,USD
+2026-12,TIA,Tirana,Europe,Round trip,All,2–4 nights,151,,,1705,USD
+2026-12,TIA,Tirana,Europe,Round trip,All,5–9 nights,104,,,1705,USD
+2026-12,TIA,Tirana,Europe,Round trip,All,10+ nights,27,,,1705,USD
+2026-12,TIA,Tirana,Europe,Round trip,Direct,All,59,,,1705,USD
+2026-12,TIA,Tirana,Europe,Round trip,Direct,2–4 nights,40,,,1705,USD
+2026-12,TIA,Tirana,Europe,Round trip,Direct,5–9 nights,17,,,1705,USD
+2026-12,TIA,Tirana,Europe,Round trip,Direct,10+ nights,2,,,1705,USD
+2026-12,TIA,Tirana,Europe,Round trip,With stops,All,226,226.50,150.00,1705,USD
+2026-12,TIA,Tirana,Europe,Round trip,With stops,2–4 nights,111,,,1705,USD
+2026-12,TIA,Tirana,Europe,Round trip,With stops,5–9 nights,87,,,1705,USD
+2026-12,TIA,Tirana,Europe,Round trip,With stops,10+ nights,25,,,1705,USD
+2026-12,TIA,Tirana,Europe,One way,All,All,104,,,1705,USD
+2026-12,TIA,Tirana,Europe,One way,Direct,All,10,,,1705,USD
+2026-12,TIA,Tirana,Europe,One way,With stops,All,94,,,1705,USD
+2026-12,RMO,Chisinau,Europe,Round trip,All,All,1912,217.00,157.00,1747,USD
+2026-12,RMO,Chisinau,Europe,Round trip,All,2–4 nights,396,217.00,155.00,1747,USD
+2026-12,RMO,Chisinau,Europe,Round trip,All,5–9 nights,642,235.00,163.10,1747,USD
+2026-12,RMO,Chisinau,Europe,Round trip,All,10+ nights,804,199.00,155.00,1747,USD
+2026-12,RMO,Chisinau,Europe,Round trip,Direct,All,119,,,1747,USD
+2026-12,RMO,Chisinau,Europe,Round trip,Direct,2–4 nights,25,,,1747,USD
+2026-12,RMO,Chisinau,Europe,Round trip,Direct,5–9 nights,52,,,1747,USD
+2026-12,RMO,Chisinau,Europe,Round trip,Direct,10+ nights,41,,,1747,USD
+2026-12,RMO,Chisinau,Europe,Round trip,With stops,All,1793,217.00,157.00,1747,USD
+2026-12,RMO,Chisinau,Europe,Round trip,With stops,2–4 nights,371,220.00,155.00,1747,USD
+2026-12,RMO,Chisinau,Europe,Round trip,With stops,5–9 nights,590,234.50,162.00,1747,USD
+2026-12,RMO,Chisinau,Europe,Round trip,With stops,10+ nights,763,199.00,155.00,1747,USD
+2026-12,RMO,Chisinau,Europe,One way,All,All,1007,96.00,75.00,1747,USD
+2026-12,RMO,Chisinau,Europe,One way,Direct,All,169,,,1747,USD
+2026-12,RMO,Chisinau,Europe,One way,With stops,All,838,97.00,75.00,1747,USD
+2026-12,MAD,Madrid,Europe,Round trip,All,All,726,228.50,168.00,3543,USD
+2026-12,MAD,Madrid,Europe,Round trip,All,2–4 nights,276,231.00,172.00,3543,USD
+2026-12,MAD,Madrid,Europe,Round trip,All,5–9 nights,380,225.00,163.90,3543,USD
+2026-12,MAD,Madrid,Europe,Round trip,All,10+ nights,60,,,3543,USD
+2026-12,MAD,Madrid,Europe,Round trip,Direct,All,49,,,3543,USD
+2026-12,MAD,Madrid,Europe,Round trip,Direct,2–4 nights,20,,,3543,USD
+2026-12,MAD,Madrid,Europe,Round trip,Direct,5–9 nights,26,,,3543,USD
+2026-12,MAD,Madrid,Europe,Round trip,Direct,10+ nights,3,,,3543,USD
+2026-12,MAD,Madrid,Europe,Round trip,With stops,All,677,226.00,165.60,3543,USD
+2026-12,MAD,Madrid,Europe,Round trip,With stops,2–4 nights,256,226.50,166.50,3543,USD
+2026-12,MAD,Madrid,Europe,Round trip,With stops,5–9 nights,354,223.50,162.00,3543,USD
+2026-12,MAD,Madrid,Europe,Round trip,With stops,10+ nights,57,,,3543,USD
+2026-12,MAD,Madrid,Europe,One way,All,All,469,105.00,76.00,3543,USD
+2026-12,MAD,Madrid,Europe,One way,Direct,All,41,,,3543,USD
+2026-12,MAD,Madrid,Europe,One way,With stops,All,428,102.00,76.00,3543,USD
+2026-12,BCN,Barcelona,Europe,Round trip,All,All,1331,243.00,163.00,3081,USD
+2026-12,BCN,Barcelona,Europe,Round trip,All,2–4 nights,503,255.00,159.00,3081,USD
+2026-12,BCN,Barcelona,Europe,Round trip,All,5–9 nights,650,239.00,160.90,3081,USD
+2026-12,BCN,Barcelona,Europe,Round trip,All,10+ nights,155,,,3081,USD
+2026-12,BCN,Barcelona,Europe,Round trip,Direct,All,8,,,3081,USD
+2026-12,BCN,Barcelona,Europe,Round trip,Direct,2–4 nights,3,,,3081,USD
+2026-12,BCN,Barcelona,Europe,Round trip,Direct,5–9 nights,5,,,3081,USD
+2026-12,BCN,Barcelona,Europe,Round trip,With stops,All,1323,243.00,163.00,3081,USD
+2026-12,BCN,Barcelona,Europe,Round trip,With stops,2–4 nights,500,254.50,158.90,3081,USD
+2026-12,BCN,Barcelona,Europe,Round trip,With stops,5–9 nights,645,238.00,160.40,3081,USD
+2026-12,BCN,Barcelona,Europe,Round trip,With stops,10+ nights,155,,,3081,USD
+2026-12,BCN,Barcelona,Europe,One way,All,All,800,95.00,68.00,3081,USD
+2026-12,BCN,Barcelona,Europe,One way,Direct,All,16,,,3081,USD
+2026-12,BCN,Barcelona,Europe,One way,With stops,All,784,94.00,68.00,3081,USD
+2026-12,HER,Heraklion,Europe,Round trip,All,All,208,246.00,129.00,970,USD
+2026-12,HER,Heraklion,Europe,Round trip,All,2–4 nights,67,,,970,USD
+2026-12,HER,Heraklion,Europe,Round trip,All,5–9 nights,92,,,970,USD
+2026-12,HER,Heraklion,Europe,Round trip,All,10+ nights,44,,,970,USD
+2026-12,HER,Heraklion,Europe,Round trip,Direct,All,71,,,970,USD
+2026-12,HER,Heraklion,Europe,Round trip,Direct,2–4 nights,34,,,970,USD
+2026-12,HER,Heraklion,Europe,Round trip,Direct,5–9 nights,21,,,970,USD
+2026-12,HER,Heraklion,Europe,Round trip,Direct,10+ nights,16,,,970,USD
+2026-12,HER,Heraklion,Europe,Round trip,With stops,All,137,,,970,USD
+2026-12,HER,Heraklion,Europe,Round trip,With stops,2–4 nights,33,,,970,USD
+2026-12,HER,Heraklion,Europe,Round trip,With stops,5–9 nights,71,,,970,USD
+2026-12,HER,Heraklion,Europe,Round trip,With stops,10+ nights,28,,,970,USD
+2026-12,HER,Heraklion,Europe,One way,All,All,55,,,970,USD
+2026-12,HER,Heraklion,Europe,One way,Direct,All,19,,,970,USD
+2026-12,HER,Heraklion,Europe,One way,With stops,All,36,,,970,USD
+2026-12,RAK,Marrakesh,Africa,Round trip,All,All,231,250.00,187.00,4026,USD
+2026-12,RAK,Marrakesh,Africa,Round trip,All,2–4 nights,24,,,4026,USD
+2026-12,RAK,Marrakesh,Africa,Round trip,All,5–9 nights,150,,,4026,USD
+2026-12,RAK,Marrakesh,Africa,Round trip,All,10+ nights,56,,,4026,USD
+2026-12,RAK,Marrakesh,Africa,Round trip,With stops,All,231,250.00,187.00,4026,USD
+2026-12,RAK,Marrakesh,Africa,Round trip,With stops,2–4 nights,24,,,4026,USD
+2026-12,RAK,Marrakesh,Africa,Round trip,With stops,5–9 nights,150,,,4026,USD
+2026-12,RAK,Marrakesh,Africa,Round trip,With stops,10+ nights,56,,,4026,USD
+2026-12,RAK,Marrakesh,Africa,One way,All,All,244,109.50,79.00,4026,USD
+2026-12,RAK,Marrakesh,Africa,One way,With stops,All,244,109.50,79.00,4026,USD
+2026-12,PRG,Prague,Europe,Round trip,All,All,2286,253.00,187.00,2634,USD
+2026-12,PRG,Prague,Europe,Round trip,All,2–4 nights,1018,243.50,186.00,2634,USD
+2026-12,PRG,Prague,Europe,Round trip,All,5–9 nights,911,257.00,189.00,2634,USD
+2026-12,PRG,Prague,Europe,Round trip,All,10+ nights,308,281.00,185.70,2634,USD
+2026-12,PRG,Prague,Europe,Round trip,Direct,All,139,,,2634,USD
+2026-12,PRG,Prague,Europe,Round trip,Direct,2–4 nights,49,,,2634,USD
+2026-12,PRG,Prague,Europe,Round trip,Direct,5–9 nights,40,,,2634,USD
+2026-12,PRG,Prague,Europe,Round trip,Direct,10+ nights,45,,,2634,USD
+2026-12,PRG,Prague,Europe,Round trip,With stops,All,2147,252.00,186.00,2634,USD
+2026-12,PRG,Prague,Europe,Round trip,With stops,2–4 nights,969,242.00,185.00,2634,USD
+2026-12,PRG,Prague,Europe,Round trip,With stops,5–9 nights,871,259.00,188.00,2634,USD
+2026-12,PRG,Prague,Europe,Round trip,With stops,10+ nights,263,268.00,184.00,2634,USD
+2026-12,PRG,Prague,Europe,One way,All,All,820,104.50,77.00,2634,USD
+2026-12,PRG,Prague,Europe,One way,Direct,All,104,,,2634,USD
+2026-12,PRG,Prague,Europe,One way,With stops,All,716,100.00,76.00,2634,USD
+2026-12,EVN,Yerevan,Caucasus,Round trip,All,All,1892,260.50,166.00,1245,USD
+2026-12,EVN,Yerevan,Caucasus,Round trip,All,2–4 nights,710,250.00,165.00,1245,USD
+2026-12,EVN,Yerevan,Caucasus,Round trip,All,5–9 nights,817,255.00,166.00,1245,USD
+2026-12,EVN,Yerevan,Caucasus,Round trip,All,10+ nights,311,276.00,165.00,1245,USD
+2026-12,EVN,Yerevan,Caucasus,Round trip,Direct,All,200,471.00,252.90,1245,USD
+2026-12,EVN,Yerevan,Caucasus,Round trip,Direct,2–4 nights,76,,,1245,USD
+2026-12,EVN,Yerevan,Caucasus,Round trip,Direct,5–9 nights,95,,,1245,USD
+2026-12,EVN,Yerevan,Caucasus,Round trip,Direct,10+ nights,28,,,1245,USD
+2026-12,EVN,Yerevan,Caucasus,Round trip,With stops,All,1692,247.00,163.00,1245,USD
+2026-12,EVN,Yerevan,Caucasus,Round trip,With stops,2–4 nights,634,234.00,163.00,1245,USD
+2026-12,EVN,Yerevan,Caucasus,Round trip,With stops,5–9 nights,722,242.50,161.10,1245,USD
+2026-12,EVN,Yerevan,Caucasus,Round trip,With stops,10+ nights,283,269.00,163.40,1245,USD
+2026-12,EVN,Yerevan,Caucasus,One way,All,All,2088,103.00,74.00,1245,USD
+2026-12,EVN,Yerevan,Caucasus,One way,Direct,All,249,116.00,98.00,1245,USD
+2026-12,EVN,Yerevan,Caucasus,One way,With stops,All,1839,101.00,73.00,1245,USD
+2026-12,BER,Berlin,Europe,Round trip,All,All,1315,272.00,188.00,2845,USD
+2026-12,BER,Berlin,Europe,Round trip,All,2–4 nights,536,280.00,186.50,2845,USD
+2026-12,BER,Berlin,Europe,Round trip,All,5–9 nights,555,262.00,191.40,2845,USD
+2026-12,BER,Berlin,Europe,Round trip,All,10+ nights,182,,,2845,USD
+2026-12,BER,Berlin,Europe,Round trip,Direct,All,19,,,2845,USD
+2026-12,BER,Berlin,Europe,Round trip,Direct,2–4 nights,6,,,2845,USD
+2026-12,BER,Berlin,Europe,Round trip,Direct,5–9 nights,7,,,2845,USD
+2026-12,BER,Berlin,Europe,Round trip,Direct,10+ nights,1,,,2845,USD
+2026-12,BER,Berlin,Europe,Round trip,With stops,All,1296,270.00,188.00,2845,USD
+2026-12,BER,Berlin,Europe,Round trip,With stops,2–4 nights,530,279.00,186.00,2845,USD
+2026-12,BER,Berlin,Europe,Round trip,With stops,5–9 nights,548,261.50,190.70,2845,USD
+2026-12,BER,Berlin,Europe,Round trip,With stops,10+ nights,181,,,2845,USD
+2026-12,BER,Berlin,Europe,One way,All,All,641,104.00,79.00,2845,USD
+2026-12,BER,Berlin,Europe,One way,Direct,All,44,,,2845,USD
+2026-12,BER,Berlin,Europe,One way,With stops,All,597,101.00,79.00,2845,USD
+2026-12,LON,London,Europe,Round trip,All,All,1784,273.00,196.00,3555,USD
+2026-12,LON,London,Europe,Round trip,All,2–4 nights,790,253.50,192.00,3555,USD
+2026-12,LON,London,Europe,Round trip,All,5–9 nights,837,284.00,201.00,3555,USD
+2026-12,LON,London,Europe,Round trip,All,10+ nights,135,,,3555,USD
+2026-12,LON,London,Europe,Round trip,Direct,All,190,,,3555,USD
+2026-12,LON,London,Europe,Round trip,Direct,2–4 nights,72,,,3555,USD
+2026-12,LON,London,Europe,Round trip,Direct,5–9 nights,107,,,3555,USD
+2026-12,LON,London,Europe,Round trip,Direct,10+ nights,10,,,3555,USD
+2026-12,LON,London,Europe,Round trip,With stops,All,1594,270.00,195.00,3555,USD
+2026-12,LON,London,Europe,Round trip,With stops,2–4 nights,718,252.00,191.00,3555,USD
+2026-12,LON,London,Europe,Round trip,With stops,5–9 nights,730,280.00,197.90,3555,USD
+2026-12,LON,London,Europe,Round trip,With stops,10+ nights,125,,,3555,USD
+2026-12,LON,London,Europe,One way,All,All,686,105.00,80.50,3555,USD
+2026-12,LON,London,Europe,One way,Direct,All,391,92.00,79.00,3555,USD
+2026-12,LON,London,Europe,One way,With stops,All,295,137.00,90.00,3555,USD
+2026-12,TBS,Tbilisi,Caucasus,Round trip,All,All,4060,280.00,206.90,1398,USD
+2026-12,TBS,Tbilisi,Caucasus,Round trip,All,2–4 nights,1123,283.00,205.00,1398,USD
+2026-12,TBS,Tbilisi,Caucasus,Round trip,All,5–9 nights,1945,275.00,208.00,1398,USD
+2026-12,TBS,Tbilisi,Caucasus,Round trip,All,10+ nights,865,281.00,200.40,1398,USD
+2026-12,TBS,Tbilisi,Caucasus,Round trip,Direct,All,2544,250.00,198.00,1398,USD
+2026-12,TBS,Tbilisi,Caucasus,Round trip,Direct,2–4 nights,673,252.00,197.00,1398,USD
+2026-12,TBS,Tbilisi,Caucasus,Round trip,Direct,5–9 nights,1235,246.00,200.00,1398,USD
+2026-12,TBS,Tbilisi,Caucasus,Round trip,Direct,10+ nights,584,255.00,197.00,1398,USD
+2026-12,TBS,Tbilisi,Caucasus,Round trip,With stops,All,1516,318.00,271.00,1398,USD
+2026-12,TBS,Tbilisi,Caucasus,Round trip,With stops,2–4 nights,450,318.00,275.90,1398,USD
+2026-12,TBS,Tbilisi,Caucasus,Round trip,With stops,5–9 nights,710,314.00,267.00,1398,USD
+2026-12,TBS,Tbilisi,Caucasus,Round trip,With stops,10+ nights,281,321.00,271.00,1398,USD
+2026-12,TBS,Tbilisi,Caucasus,One way,All,All,2790,142.00,101.00,1398,USD
+2026-12,TBS,Tbilisi,Caucasus,One way,Direct,All,1653,124.00,100.00,1398,USD
+2026-12,TBS,Tbilisi,Caucasus,One way,With stops,All,1137,181.00,140.00,1398,USD
+2026-12,IST,Istanbul,Europe,Round trip,All,All,836,286.50,211.00,1134,USD
+2026-12,IST,Istanbul,Europe,Round trip,All,2–4 nights,338,304.00,209.10,1134,USD
+2026-12,IST,Istanbul,Europe,Round trip,All,5–9 nights,373,267.00,207.00,1134,USD
+2026-12,IST,Istanbul,Europe,Round trip,All,10+ nights,98,,,1134,USD
+2026-12,IST,Istanbul,Europe,Round trip,With stops,All,836,286.50,211.00,1134,USD
+2026-12,IST,Istanbul,Europe,Round trip,With stops,2–4 nights,338,304.00,209.10,1134,USD
+2026-12,IST,Istanbul,Europe,Round trip,With stops,5–9 nights,373,267.00,207.00,1134,USD
+2026-12,IST,Istanbul,Europe,Round trip,With stops,10+ nights,98,,,1134,USD
+2026-12,IST,Istanbul,Europe,One way,All,All,694,124.00,102.00,1134,USD
+2026-12,IST,Istanbul,Europe,One way,With stops,All,694,124.00,102.00,1134,USD
+2026-12,ZRH,Zurich,Europe,Round trip,All,All,400,287.00,198.00,2807,USD
+2026-12,ZRH,Zurich,Europe,Round trip,All,2–4 nights,155,,,2807,USD
+2026-12,ZRH,Zurich,Europe,Round trip,All,5–9 nights,173,,,2807,USD
+2026-12,ZRH,Zurich,Europe,Round trip,All,10+ nights,53,,,2807,USD
+2026-12,ZRH,Zurich,Europe,Round trip,Direct,All,62,,,2807,USD
+2026-12,ZRH,Zurich,Europe,Round trip,Direct,2–4 nights,26,,,2807,USD
+2026-12,ZRH,Zurich,Europe,Round trip,Direct,5–9 nights,29,,,2807,USD
+2026-12,ZRH,Zurich,Europe,Round trip,Direct,10+ nights,7,,,2807,USD
+2026-12,ZRH,Zurich,Europe,Round trip,With stops,All,338,291.00,197.40,2807,USD
+2026-12,ZRH,Zurich,Europe,Round trip,With stops,2–4 nights,129,,,2807,USD
+2026-12,ZRH,Zurich,Europe,Round trip,With stops,5–9 nights,144,,,2807,USD
+2026-12,ZRH,Zurich,Europe,Round trip,With stops,10+ nights,46,,,2807,USD
+2026-12,ZRH,Zurich,Europe,One way,All,All,219,115.00,96.00,2807,USD
+2026-12,ZRH,Zurich,Europe,One way,Direct,All,19,,,2807,USD
+2026-12,ZRH,Zurich,Europe,One way,With stops,All,200,107.00,95.00,2807,USD
+2026-12,BEG,Belgrade,Europe,Round trip,All,All,1121,295.00,199.00,1902,USD
+2026-12,BEG,Belgrade,Europe,Round trip,All,2–4 nights,397,280.00,191.60,1902,USD
+2026-12,BEG,Belgrade,Europe,Round trip,All,5–9 nights,542,303.00,203.10,1902,USD
+2026-12,BEG,Belgrade,Europe,Round trip,All,10+ nights,144,,,1902,USD
+2026-12,BEG,Belgrade,Europe,Round trip,Direct,All,93,,,1902,USD
+2026-12,BEG,Belgrade,Europe,Round trip,Direct,2–4 nights,19,,,1902,USD
+2026-12,BEG,Belgrade,Europe,Round trip,Direct,5–9 nights,52,,,1902,USD
+2026-12,BEG,Belgrade,Europe,Round trip,Direct,10+ nights,21,,,1902,USD
+2026-12,BEG,Belgrade,Europe,Round trip,With stops,All,1028,295.00,196.00,1902,USD
+2026-12,BEG,Belgrade,Europe,Round trip,With stops,2–4 nights,378,280.50,191.00,1902,USD
+2026-12,BEG,Belgrade,Europe,Round trip,With stops,5–9 nights,490,304.00,200.00,1902,USD
+2026-12,BEG,Belgrade,Europe,Round trip,With stops,10+ nights,123,,,1902,USD
+2026-12,BEG,Belgrade,Europe,One way,All,All,1103,123.00,83.00,1902,USD
+2026-12,BEG,Belgrade,Europe,One way,Direct,All,76,,,1902,USD
+2026-12,BEG,Belgrade,Europe,One way,With stops,All,1027,119.00,82.00,1902,USD
+2026-12,FRA,Frankfurt,Europe,Round trip,All,All,482,296.00,223.00,2953,USD
+2026-12,FRA,Frankfurt,Europe,Round trip,All,2–4 nights,174,,,2953,USD
+2026-12,FRA,Frankfurt,Europe,Round trip,All,5–9 nights,189,,,2953,USD
+2026-12,FRA,Frankfurt,Europe,Round trip,All,10+ nights,108,,,2953,USD
+2026-12,FRA,Frankfurt,Europe,Round trip,Direct,All,58,,,2953,USD
+2026-12,FRA,Frankfurt,Europe,Round trip,Direct,2–4 nights,36,,,2953,USD
+2026-12,FRA,Frankfurt,Europe,Round trip,Direct,5–9 nights,17,,,2953,USD
+2026-12,FRA,Frankfurt,Europe,Round trip,Direct,10+ nights,2,,,2953,USD
+2026-12,FRA,Frankfurt,Europe,Round trip,With stops,All,424,289.00,221.30,2953,USD
+2026-12,FRA,Frankfurt,Europe,Round trip,With stops,2–4 nights,138,,,2953,USD
+2026-12,FRA,Frankfurt,Europe,Round trip,With stops,5–9 nights,172,,,2953,USD
+2026-12,FRA,Frankfurt,Europe,Round trip,With stops,10+ nights,106,,,2953,USD
+2026-12,FRA,Frankfurt,Europe,One way,All,All,335,112.00,88.00,2953,USD
+2026-12,FRA,Frankfurt,Europe,One way,Direct,All,91,,,2953,USD
+2026-12,FRA,Frankfurt,Europe,One way,With stops,All,244,109.50,87.00,2953,USD
+2026-12,PAR,Paris,Europe,Round trip,All,All,1998,301.00,213.00,3282,USD
+2026-12,PAR,Paris,Europe,Round trip,All,2–4 nights,795,288.00,213.40,3282,USD
+2026-12,PAR,Paris,Europe,Round trip,All,5–9 nights,933,294.00,207.20,3282,USD
+2026-12,PAR,Paris,Europe,Round trip,All,10+ nights,193,,,3282,USD
+2026-12,PAR,Paris,Europe,Round trip,Direct,All,34,,,3282,USD
+2026-12,PAR,Paris,Europe,Round trip,Direct,2–4 nights,7,,,3282,USD
+2026-12,PAR,Paris,Europe,Round trip,Direct,5–9 nights,20,,,3282,USD
+2026-12,PAR,Paris,Europe,Round trip,Direct,10+ nights,7,,,3282,USD
+2026-12,PAR,Paris,Europe,Round trip,With stops,All,1964,299.00,212.30,3282,USD
+2026-12,PAR,Paris,Europe,Round trip,With stops,2–4 nights,788,288.00,213.00,3282,USD
+2026-12,PAR,Paris,Europe,Round trip,With stops,5–9 nights,913,292.00,206.00,3282,USD
+2026-12,PAR,Paris,Europe,Round trip,With stops,10+ nights,186,,,3282,USD
+2026-12,PAR,Paris,Europe,One way,All,All,912,122.00,85.00,3282,USD
+2026-12,PAR,Paris,Europe,One way,Direct,All,45,,,3282,USD
+2026-12,PAR,Paris,Europe,One way,With stops,All,867,120.00,84.00,3282,USD
+2026-12,VIE,Vienna,Europe,Round trip,All,All,1132,312.00,212.10,2362,USD
+2026-12,VIE,Vienna,Europe,Round trip,All,2–4 nights,550,317.00,225.80,2362,USD
+2026-12,VIE,Vienna,Europe,Round trip,All,5–9 nights,487,305.00,188.00,2362,USD
+2026-12,VIE,Vienna,Europe,Round trip,All,10+ nights,74,,,2362,USD
+2026-12,VIE,Vienna,Europe,Round trip,Direct,All,156,,,2362,USD
+2026-12,VIE,Vienna,Europe,Round trip,Direct,2–4 nights,69,,,2362,USD
+2026-12,VIE,Vienna,Europe,Round trip,Direct,5–9 nights,69,,,2362,USD
+2026-12,VIE,Vienna,Europe,Round trip,Direct,10+ nights,13,,,2362,USD
+2026-12,VIE,Vienna,Europe,Round trip,With stops,All,976,313.50,200.50,2362,USD
+2026-12,VIE,Vienna,Europe,Round trip,With stops,2–4 nights,481,319.00,220.00,2362,USD
+2026-12,VIE,Vienna,Europe,Round trip,With stops,5–9 nights,418,305.50,183.40,2362,USD
+2026-12,VIE,Vienna,Europe,Round trip,With stops,10+ nights,61,,,2362,USD
+2026-12,VIE,Vienna,Europe,One way,All,All,507,120.00,79.00,2362,USD
+2026-12,VIE,Vienna,Europe,One way,Direct,All,60,,,2362,USD
+2026-12,VIE,Vienna,Europe,One way,With stops,All,447,114.00,78.00,2362,USD
+2026-12,BUS,Batumi,Caucasus,Round trip,All,All,2055,317.00,190.00,1224,USD
+2026-12,BUS,Batumi,Caucasus,Round trip,All,2–4 nights,804,322.50,200.00,1224,USD
+2026-12,BUS,Batumi,Caucasus,Round trip,All,5–9 nights,843,296.00,176.00,1224,USD
+2026-12,BUS,Batumi,Caucasus,Round trip,All,10+ nights,222,296.50,214.10,1224,USD
+2026-12,BUS,Batumi,Caucasus,Round trip,Direct,All,1511,274.00,180.00,1224,USD
+2026-12,BUS,Batumi,Caucasus,Round trip,Direct,2–4 nights,552,263.50,184.00,1224,USD
+2026-12,BUS,Batumi,Caucasus,Round trip,Direct,5–9 nights,664,262.00,168.00,1224,USD
+2026-12,BUS,Batumi,Caucasus,Round trip,Direct,10+ nights,190,,,1224,USD
+2026-12,BUS,Batumi,Caucasus,Round trip,With stops,All,544,404.50,321.00,1224,USD
+2026-12,BUS,Batumi,Caucasus,Round trip,With stops,2–4 nights,252,409.00,334.00,1224,USD
+2026-12,BUS,Batumi,Caucasus,Round trip,With stops,5–9 nights,179,,,1224,USD
+2026-12,BUS,Batumi,Caucasus,Round trip,With stops,10+ nights,32,,,1224,USD
+2026-12,BUS,Batumi,Caucasus,One way,All,All,1153,145.00,102.00,1224,USD
+2026-12,BUS,Batumi,Caucasus,One way,Direct,All,895,128.00,101.40,1224,USD
+2026-12,BUS,Batumi,Caucasus,One way,With stops,All,258,214.00,176.00,1224,USD
+2026-12,REK,Reykjavik,Europe,Round trip,All,All,201,318.00,245.00,5277,USD
+2026-12,REK,Reykjavik,Europe,Round trip,All,2–4 nights,20,,,5277,USD
+2026-12,REK,Reykjavik,Europe,Round trip,All,5–9 nights,140,,,5277,USD
+2026-12,REK,Reykjavik,Europe,Round trip,All,10+ nights,41,,,5277,USD
+2026-12,REK,Reykjavik,Europe,Round trip,With stops,All,201,318.00,245.00,5277,USD
+2026-12,REK,Reykjavik,Europe,Round trip,With stops,2–4 nights,20,,,5277,USD
+2026-12,REK,Reykjavik,Europe,Round trip,With stops,5–9 nights,140,,,5277,USD
+2026-12,REK,Reykjavik,Europe,Round trip,With stops,10+ nights,41,,,5277,USD
+2026-12,REK,Reykjavik,Europe,One way,All,All,81,,,5277,USD
+2026-12,REK,Reykjavik,Europe,One way,With stops,All,81,,,5277,USD
+2026-12,BAK,Baku,Caucasus,Round trip,All,All,2525,327.00,184.00,1651,USD
+2026-12,BAK,Baku,Caucasus,Round trip,All,2–4 nights,761,309.00,183.00,1651,USD
+2026-12,BAK,Baku,Caucasus,Round trip,All,5–9 nights,1097,326.00,183.00,1651,USD
+2026-12,BAK,Baku,Caucasus,Round trip,All,10+ nights,571,338.00,214.00,1651,USD
+2026-12,BAK,Baku,Caucasus,Round trip,Direct,All,1985,317.00,183.00,1651,USD
+2026-12,BAK,Baku,Caucasus,Round trip,Direct,2–4 nights,576,279.50,179.00,1651,USD
+2026-12,BAK,Baku,Caucasus,Round trip,Direct,5–9 nights,860,309.50,183.00,1651,USD
+2026-12,BAK,Baku,Caucasus,Round trip,Direct,10+ nights,481,342.00,208.00,1651,USD
+2026-12,BAK,Baku,Caucasus,Round trip,With stops,All,540,355.00,237.90,1651,USD
+2026-12,BAK,Baku,Caucasus,Round trip,With stops,2–4 nights,185,,,1651,USD
+2026-12,BAK,Baku,Caucasus,Round trip,With stops,5–9 nights,237,365.00,241.60,1651,USD
+2026-12,BAK,Baku,Caucasus,Round trip,With stops,10+ nights,90,,,1651,USD
+2026-12,BAK,Baku,Caucasus,One way,All,All,1794,137.50,94.00,1651,USD
+2026-12,BAK,Baku,Caucasus,One way,Direct,All,1171,139.00,94.00,1651,USD
+2026-12,BAK,Baku,Caucasus,One way,With stops,All,623,130.00,106.00,1651,USD
+2026-12,AMS,Amsterdam,Europe,Round trip,All,All,953,335.00,262.00,3311,USD
+2026-12,AMS,Amsterdam,Europe,Round trip,All,2–4 nights,474,333.50,260.00,3311,USD
+2026-12,AMS,Amsterdam,Europe,Round trip,All,5–9 nights,374,338.00,260.00,3311,USD
+2026-12,AMS,Amsterdam,Europe,Round trip,All,10+ nights,85,,,3311,USD
+2026-12,AMS,Amsterdam,Europe,Round trip,Direct,All,89,,,3311,USD
+2026-12,AMS,Amsterdam,Europe,Round trip,Direct,2–4 nights,36,,,3311,USD
+2026-12,AMS,Amsterdam,Europe,Round trip,Direct,5–9 nights,47,,,3311,USD
+2026-12,AMS,Amsterdam,Europe,Round trip,Direct,10+ nights,3,,,3311,USD
+2026-12,AMS,Amsterdam,Europe,Round trip,With stops,All,864,327.00,260.00,3311,USD
+2026-12,AMS,Amsterdam,Europe,Round trip,With stops,2–4 nights,438,324.50,258.70,3311,USD
+2026-12,AMS,Amsterdam,Europe,Round trip,With stops,5–9 nights,327,325.00,256.00,3311,USD
+2026-12,AMS,Amsterdam,Europe,Round trip,With stops,10+ nights,82,,,3311,USD
+2026-12,AMS,Amsterdam,Europe,One way,All,All,434,124.00,90.00,3311,USD
+2026-12,AMS,Amsterdam,Europe,One way,Direct,All,22,,,3311,USD
+2026-12,AMS,Amsterdam,Europe,One way,With stops,All,412,123.00,88.10,3311,USD
+2026-12,LIS,Lisbon,Europe,Round trip,All,All,784,336.00,225.30,4019,USD
+2026-12,LIS,Lisbon,Europe,Round trip,All,2–4 nights,178,,,4019,USD
+2026-12,LIS,Lisbon,Europe,Round trip,All,5–9 nights,395,323.00,224.40,4019,USD
+2026-12,LIS,Lisbon,Europe,Round trip,All,10+ nights,186,,,4019,USD
+2026-12,LIS,Lisbon,Europe,Round trip,With stops,All,784,336.00,225.30,4019,USD
+2026-12,LIS,Lisbon,Europe,Round trip,With stops,2–4 nights,178,,,4019,USD
+2026-12,LIS,Lisbon,Europe,Round trip,With stops,5–9 nights,395,323.00,224.40,4019,USD
+2026-12,LIS,Lisbon,Europe,Round trip,With stops,10+ nights,186,,,4019,USD
+2026-12,LIS,Lisbon,Europe,One way,All,All,451,136.00,92.00,4019,USD
+2026-12,LIS,Lisbon,Europe,One way,Direct,All,2,,,4019,USD
+2026-12,LIS,Lisbon,Europe,One way,With stops,All,449,136.00,92.00,4019,USD
+2026-12,MUC,Munich,Europe,Round trip,All,All,561,336.00,253.00,2654,USD
+2026-12,MUC,Munich,Europe,Round trip,All,2–4 nights,160,,,2654,USD
+2026-12,MUC,Munich,Europe,Round trip,All,5–9 nights,303,339.00,261.60,2654,USD
+2026-12,MUC,Munich,Europe,Round trip,All,10+ nights,75,,,2654,USD
+2026-12,MUC,Munich,Europe,Round trip,Direct,All,47,,,2654,USD
+2026-12,MUC,Munich,Europe,Round trip,Direct,2–4 nights,14,,,2654,USD
+2026-12,MUC,Munich,Europe,Round trip,Direct,5–9 nights,32,,,2654,USD
+2026-12,MUC,Munich,Europe,Round trip,Direct,10+ nights,1,,,2654,USD
+2026-12,MUC,Munich,Europe,Round trip,With stops,All,514,330.50,248.30,2654,USD
+2026-12,MUC,Munich,Europe,Round trip,With stops,2–4 nights,146,,,2654,USD
+2026-12,MUC,Munich,Europe,Round trip,With stops,5–9 nights,271,334.00,255.00,2654,USD
+2026-12,MUC,Munich,Europe,Round trip,With stops,10+ nights,74,,,2654,USD
+2026-12,MUC,Munich,Europe,One way,All,All,399,147.00,106.00,2654,USD
+2026-12,MUC,Munich,Europe,One way,Direct,All,55,,,2654,USD
+2026-12,MUC,Munich,Europe,One way,With stops,All,344,138.50,105.00,2654,USD
+2026-12,DUS,Dusseldorf,Europe,Round trip,All,All,285,358.00,211.40,3134,USD
+2026-12,DUS,Dusseldorf,Europe,Round trip,All,2–4 nights,75,,,3134,USD
+2026-12,DUS,Dusseldorf,Europe,Round trip,All,5–9 nights,109,,,3134,USD
+2026-12,DUS,Dusseldorf,Europe,Round trip,All,10+ nights,94,,,3134,USD
+2026-12,DUS,Dusseldorf,Europe,Round trip,Direct,All,10,,,3134,USD
+2026-12,DUS,Dusseldorf,Europe,Round trip,Direct,2–4 nights,2,,,3134,USD
+2026-12,DUS,Dusseldorf,Europe,Round trip,Direct,5–9 nights,7,,,3134,USD
+2026-12,DUS,Dusseldorf,Europe,Round trip,Direct,10+ nights,1,,,3134,USD
+2026-12,DUS,Dusseldorf,Europe,Round trip,With stops,All,275,359.00,211.00,3134,USD
+2026-12,DUS,Dusseldorf,Europe,Round trip,With stops,2–4 nights,73,,,3134,USD
+2026-12,DUS,Dusseldorf,Europe,Round trip,With stops,5–9 nights,102,,,3134,USD
+2026-12,DUS,Dusseldorf,Europe,Round trip,With stops,10+ nights,93,,,3134,USD
+2026-12,DUS,Dusseldorf,Europe,One way,All,All,237,123.00,83.00,3134,USD
+2026-12,DUS,Dusseldorf,Europe,One way,Direct,All,22,,,3134,USD
+2026-12,DUS,Dusseldorf,Europe,One way,With stops,All,215,120.00,83.00,3134,USD
+2026-12,AYT,Antalya,Europe,Round trip,All,All,229,370.00,311.40,660,USD
+2026-12,AYT,Antalya,Europe,Round trip,All,2–4 nights,38,,,660,USD
+2026-12,AYT,Antalya,Europe,Round trip,All,5–9 nights,131,,,660,USD
+2026-12,AYT,Antalya,Europe,Round trip,All,10+ nights,55,,,660,USD
+2026-12,AYT,Antalya,Europe,Round trip,With stops,All,229,370.00,311.40,660,USD
+2026-12,AYT,Antalya,Europe,Round trip,With stops,2–4 nights,38,,,660,USD
+2026-12,AYT,Antalya,Europe,Round trip,With stops,5–9 nights,131,,,660,USD
+2026-12,AYT,Antalya,Europe,Round trip,With stops,10+ nights,55,,,660,USD
+2026-12,AYT,Antalya,Europe,One way,All,All,335,172.00,126.00,660,USD
+2026-12,AYT,Antalya,Europe,One way,With stops,All,335,172.00,126.00,660,USD
+2026-12,TIV,Tivat,Europe,Round trip,All,All,206,401.00,316.00,1833,USD
+2026-12,TIV,Tivat,Europe,Round trip,All,2–4 nights,45,,,1833,USD
+2026-12,TIV,Tivat,Europe,Round trip,All,5–9 nights,119,,,1833,USD
+2026-12,TIV,Tivat,Europe,Round trip,All,10+ nights,41,,,1833,USD
+2026-12,TIV,Tivat,Europe,Round trip,Direct,All,68,,,1833,USD
+2026-12,TIV,Tivat,Europe,Round trip,Direct,2–4 nights,12,,,1833,USD
+2026-12,TIV,Tivat,Europe,Round trip,Direct,5–9 nights,37,,,1833,USD
+2026-12,TIV,Tivat,Europe,Round trip,Direct,10+ nights,19,,,1833,USD
+2026-12,TIV,Tivat,Europe,Round trip,With stops,All,138,,,1833,USD
+2026-12,TIV,Tivat,Europe,Round trip,With stops,2–4 nights,33,,,1833,USD
+2026-12,TIV,Tivat,Europe,Round trip,With stops,5–9 nights,82,,,1833,USD
+2026-12,TIV,Tivat,Europe,Round trip,With stops,10+ nights,22,,,1833,USD
+2026-12,TIV,Tivat,Europe,One way,All,All,162,,,1833,USD
+2026-12,TIV,Tivat,Europe,One way,Direct,All,29,,,1833,USD
+2026-12,TIV,Tivat,Europe,One way,With stops,All,133,,,1833,USD
+2026-12,RIX,Riga,Europe,Round trip,All,All,258,446.00,296.70,2894,USD
+2026-12,RIX,Riga,Europe,Round trip,All,2–4 nights,93,,,2894,USD
+2026-12,RIX,Riga,Europe,Round trip,All,5–9 nights,89,,,2894,USD
+2026-12,RIX,Riga,Europe,Round trip,All,10+ nights,59,,,2894,USD
+2026-12,RIX,Riga,Europe,Round trip,Direct,All,3,,,2894,USD
+2026-12,RIX,Riga,Europe,Round trip,Direct,5–9 nights,2,,,2894,USD
+2026-12,RIX,Riga,Europe,Round trip,Direct,10+ nights,1,,,2894,USD
+2026-12,RIX,Riga,Europe,Round trip,With stops,All,255,447.00,296.40,2894,USD
+2026-12,RIX,Riga,Europe,Round trip,With stops,2–4 nights,93,,,2894,USD
+2026-12,RIX,Riga,Europe,Round trip,With stops,5–9 nights,87,,,2894,USD
+2026-12,RIX,Riga,Europe,Round trip,With stops,10+ nights,58,,,2894,USD
+2026-12,RIX,Riga,Europe,One way,All,All,232,156.00,92.10,2894,USD
+2026-12,RIX,Riga,Europe,One way,Direct,All,1,,,2894,USD
+2026-12,RIX,Riga,Europe,One way,With stops,All,231,155.00,92.00,2894,USD
+2026-12,DXB,Dubai,Gulf,Round trip,All,All,1749,535.00,345.00,2131,USD
+2026-12,DXB,Dubai,Gulf,Round trip,All,2–4 nights,677,534.00,352.00,2131,USD
+2026-12,DXB,Dubai,Gulf,Round trip,All,5–9 nights,815,533.00,315.40,2131,USD
+2026-12,DXB,Dubai,Gulf,Round trip,All,10+ nights,205,511.00,367.20,2131,USD
+2026-12,DXB,Dubai,Gulf,Round trip,Direct,All,920,406.00,315.00,2131,USD
+2026-12,DXB,Dubai,Gulf,Round trip,Direct,2–4 nights,347,390.00,341.60,2131,USD
+2026-12,DXB,Dubai,Gulf,Round trip,Direct,5–9 nights,444,406.00,300.00,2131,USD
+2026-12,DXB,Dubai,Gulf,Round trip,Direct,10+ nights,103,,,2131,USD
+2026-12,DXB,Dubai,Gulf,Round trip,With stops,All,829,613.00,469.80,2131,USD
+2026-12,DXB,Dubai,Gulf,Round trip,With stops,2–4 nights,330,594.50,467.90,2131,USD
+2026-12,DXB,Dubai,Gulf,Round trip,With stops,5–9 nights,371,637.00,474.00,2131,USD
+2026-12,DXB,Dubai,Gulf,Round trip,With stops,10+ nights,102,,,2131,USD
+2026-12,DXB,Dubai,Gulf,One way,All,All,873,257.00,175.00,2131,USD
+2026-12,DXB,Dubai,Gulf,One way,Direct,All,307,194.00,160.00,2131,USD
+2026-12,DXB,Dubai,Gulf,One way,With stops,All,566,293.50,223.50,2131,USD
+2026-12,AUH,Abu Dhabi,Gulf,Round trip,All,All,579,563.00,392.00,2108,USD
+2026-12,AUH,Abu Dhabi,Gulf,Round trip,All,2–4 nights,215,569.00,409.00,2108,USD
+2026-12,AUH,Abu Dhabi,Gulf,Round trip,All,5–9 nights,283,539.00,377.00,2108,USD
+2026-12,AUH,Abu Dhabi,Gulf,Round trip,All,10+ nights,67,,,2108,USD
+2026-12,AUH,Abu Dhabi,Gulf,Round trip,Direct,All,307,505.00,376.20,2108,USD
+2026-12,AUH,Abu Dhabi,Gulf,Round trip,Direct,2–4 nights,106,,,2108,USD
+2026-12,AUH,Abu Dhabi,Gulf,Round trip,Direct,5–9 nights,167,,,2108,USD
+2026-12,AUH,Abu Dhabi,Gulf,Round trip,Direct,10+ nights,23,,,2108,USD
+2026-12,AUH,Abu Dhabi,Gulf,Round trip,With stops,All,272,621.00,427.70,2108,USD
+2026-12,AUH,Abu Dhabi,Gulf,Round trip,With stops,2–4 nights,109,,,2108,USD
+2026-12,AUH,Abu Dhabi,Gulf,Round trip,With stops,5–9 nights,116,,,2108,USD
+2026-12,AUH,Abu Dhabi,Gulf,Round trip,With stops,10+ nights,44,,,2108,USD
+2026-12,AUH,Abu Dhabi,Gulf,One way,All,All,516,229.50,185.00,2108,USD
+2026-12,AUH,Abu Dhabi,Gulf,One way,Direct,All,198,,,2108,USD
+2026-12,AUH,Abu Dhabi,Gulf,One way,With stops,All,318,280.50,183.00,2108,USD
+2026-12,SHJ,Sharjah,Gulf,Round trip,All,All,607,665.00,501.00,2142,USD
+2026-12,SHJ,Sharjah,Gulf,Round trip,All,2–4 nights,246,651.00,494.00,2142,USD
+2026-12,SHJ,Sharjah,Gulf,Round trip,All,5–9 nights,256,676.00,504.00,2142,USD
+2026-12,SHJ,Sharjah,Gulf,Round trip,All,10+ nights,80,,,2142,USD
+2026-12,SHJ,Sharjah,Gulf,Round trip,With stops,All,607,665.00,501.00,2142,USD
+2026-12,SHJ,Sharjah,Gulf,Round trip,With stops,2–4 nights,246,651.00,494.00,2142,USD
+2026-12,SHJ,Sharjah,Gulf,Round trip,With stops,5–9 nights,256,676.00,504.00,2142,USD
+2026-12,SHJ,Sharjah,Gulf,Round trip,With stops,10+ nights,80,,,2142,USD
+2026-12,SHJ,Sharjah,Gulf,One way,All,All,214,292.50,231.00,2142,USD
+2026-12,SHJ,Sharjah,Gulf,One way,With stops,All,214,292.50,231.00,2142,USD
+2026-12,SHA,Shanghai,Asia,Round trip,All,All,416,793.50,617.00,7978,USD
+2026-12,SHA,Shanghai,Asia,Round trip,All,2–4 nights,19,,,7978,USD
+2026-12,SHA,Shanghai,Asia,Round trip,All,5–9 nights,204,729.50,612.30,7978,USD
+2026-12,SHA,Shanghai,Asia,Round trip,All,10+ nights,192,,,7978,USD
+2026-12,SHA,Shanghai,Asia,Round trip,With stops,All,416,793.50,617.00,7978,USD
+2026-12,SHA,Shanghai,Asia,Round trip,With stops,2–4 nights,19,,,7978,USD
+2026-12,SHA,Shanghai,Asia,Round trip,With stops,5–9 nights,204,729.50,612.30,7978,USD
+2026-12,SHA,Shanghai,Asia,Round trip,With stops,10+ nights,192,,,7978,USD
+2026-12,SHA,Shanghai,Asia,One way,All,All,194,,,7978,USD
+2026-12,SHA,Shanghai,Asia,One way,With stops,All,194,,,7978,USD
+2026-12,NYC,New York,North America,Round trip,All,All,1130,807.00,695.00,9116,USD
+2026-12,NYC,New York,North America,Round trip,All,2–4 nights,78,,,9116,USD
+2026-12,NYC,New York,North America,Round trip,All,5–9 nights,502,788.50,686.00,9116,USD
+2026-12,NYC,New York,North America,Round trip,All,10+ nights,517,815.00,712.40,9116,USD
+2026-12,NYC,New York,North America,Round trip,Direct,All,46,,,9116,USD
+2026-12,NYC,New York,North America,Round trip,Direct,2–4 nights,7,,,9116,USD
+2026-12,NYC,New York,North America,Round trip,Direct,5–9 nights,20,,,9140,USD
+2026-12,NYC,New York,North America,Round trip,Direct,10+ nights,16,,,9116,USD
+2026-12,NYC,New York,North America,Round trip,With stops,All,1084,803.00,694.00,9116,USD
+2026-12,NYC,New York,North America,Round trip,With stops,2–4 nights,71,,,9116,USD
+2026-12,NYC,New York,North America,Round trip,With stops,5–9 nights,482,782.00,685.10,9116,USD
+2026-12,NYC,New York,North America,Round trip,With stops,10+ nights,501,814.00,709.00,9116,USD
+2026-12,NYC,New York,North America,One way,All,All,615,450.00,387.00,9116,USD
+2026-12,NYC,New York,North America,One way,Direct,All,174,,,9116,USD
+2026-12,NYC,New York,North America,One way,With stops,All,441,447.00,380.00,9116,USD
+2026-12,ZNZ,Zanzibar,Africa,Round trip,All,All,342,816.00,681.20,4274,USD
+2026-12,ZNZ,Zanzibar,Africa,Round trip,All,2–4 nights,18,,,4274,USD
+2026-12,ZNZ,Zanzibar,Africa,Round trip,All,5–9 nights,233,816.00,700.40,4274,USD
+2026-12,ZNZ,Zanzibar,Africa,Round trip,All,10+ nights,88,,,4274,USD
+2026-12,ZNZ,Zanzibar,Africa,Round trip,Direct,All,43,,,4274,USD
+2026-12,ZNZ,Zanzibar,Africa,Round trip,Direct,2–4 nights,2,,,4274,USD
+2026-12,ZNZ,Zanzibar,Africa,Round trip,Direct,5–9 nights,35,,,4274,USD
+2026-12,ZNZ,Zanzibar,Africa,Round trip,Direct,10+ nights,6,,,4274,USD
+2026-12,ZNZ,Zanzibar,Africa,Round trip,With stops,All,299,823.00,677.00,4274,USD
+2026-12,ZNZ,Zanzibar,Africa,Round trip,With stops,2–4 nights,16,,,4274,USD
+2026-12,ZNZ,Zanzibar,Africa,Round trip,With stops,5–9 nights,198,,,4274,USD
+2026-12,ZNZ,Zanzibar,Africa,Round trip,With stops,10+ nights,82,,,4274,USD
+2026-12,ZNZ,Zanzibar,Africa,One way,All,All,154,,,4274,USD
+2026-12,ZNZ,Zanzibar,Africa,One way,Direct,All,49,,,4274,USD
+2026-12,ZNZ,Zanzibar,Africa,One way,With stops,All,105,,,4274,USD
+2026-12,BKK,Bangkok,Asia,Round trip,All,All,1528,837.00,723.00,6946,USD
+2026-12,BKK,Bangkok,Asia,Round trip,All,2–4 nights,47,,,6946,USD
+2026-12,BKK,Bangkok,Asia,Round trip,All,5–9 nights,256,861.50,725.00,6946,USD
+2026-12,BKK,Bangkok,Asia,Round trip,All,10+ nights,1212,830.00,723.00,6946,USD
+2026-12,BKK,Bangkok,Asia,Round trip,Direct,All,5,,,6946,USD
+2026-12,BKK,Bangkok,Asia,Round trip,Direct,5–9 nights,3,,,6946,USD
+2026-12,BKK,Bangkok,Asia,Round trip,Direct,10+ nights,1,,,6946,USD
+2026-12,BKK,Bangkok,Asia,Round trip,With stops,All,1523,837.00,723.00,6946,USD
+2026-12,BKK,Bangkok,Asia,Round trip,With stops,2–4 nights,47,,,6946,USD
+2026-12,BKK,Bangkok,Asia,Round trip,With stops,5–9 nights,253,864.00,723.20,6946,USD
+2026-12,BKK,Bangkok,Asia,Round trip,With stops,10+ nights,1211,830.00,723.00,6946,USD
+2026-12,BKK,Bangkok,Asia,One way,All,All,759,454.00,391.80,6946,USD
+2026-12,BKK,Bangkok,Asia,One way,Direct,All,5,,,6946,USD
+2026-12,BKK,Bangkok,Asia,One way,With stops,All,754,453.50,392.00,6946,USD
+2026-12,CMB,Colombo,Asia,Round trip,All,All,399,857.00,743.80,5406,USD
+2026-12,CMB,Colombo,Asia,Round trip,All,2–4 nights,7,,,5406,USD
+2026-12,CMB,Colombo,Asia,Round trip,All,5–9 nights,145,,,5406,USD
+2026-12,CMB,Colombo,Asia,Round trip,All,10+ nights,241,853.00,767.00,5406,USD
+2026-12,CMB,Colombo,Asia,Round trip,With stops,All,399,857.00,743.80,5406,USD
+2026-12,CMB,Colombo,Asia,Round trip,With stops,2–4 nights,7,,,5406,USD
+2026-12,CMB,Colombo,Asia,Round trip,With stops,5–9 nights,145,,,5406,USD
+2026-12,CMB,Colombo,Asia,Round trip,With stops,10+ nights,241,853.00,767.00,5406,USD
+2026-12,CMB,Colombo,Asia,One way,All,All,223,448.00,401.40,5406,USD
+2026-12,CMB,Colombo,Asia,One way,With stops,All,223,448.00,401.40,5406,USD
+2026-12,YTO,Toronto,North America,Round trip,All,All,515,930.00,783.20,9293,USD
+2026-12,YTO,Toronto,North America,Round trip,All,2–4 nights,5,,,9293,USD
+2026-12,YTO,Toronto,North America,Round trip,All,5–9 nights,126,,,9293,USD
+2026-12,YTO,Toronto,North America,Round trip,All,10+ nights,376,920.50,782.50,9293,USD
+2026-12,YTO,Toronto,North America,Round trip,Direct,All,1,,,9293,USD
+2026-12,YTO,Toronto,North America,Round trip,Direct,10+ nights,1,,,9293,USD
+2026-12,YTO,Toronto,North America,Round trip,With stops,All,514,930.00,785.00,9293,USD
+2026-12,YTO,Toronto,North America,Round trip,With stops,2–4 nights,5,,,9293,USD
+2026-12,YTO,Toronto,North America,Round trip,With stops,5–9 nights,126,,,9293,USD
+2026-12,YTO,Toronto,North America,Round trip,With stops,10+ nights,375,921.00,785.00,9293,USD
+2026-12,YTO,Toronto,North America,One way,All,All,186,,,9293,USD
+2026-12,YTO,Toronto,North America,One way,With stops,All,186,,,9293,USD
+2026-12,HKT,Phuket,Asia,Round trip,All,All,1157,956.00,816.00,7032,USD
+2026-12,HKT,Phuket,Asia,Round trip,All,2–4 nights,45,,,7032,USD
+2026-12,HKT,Phuket,Asia,Round trip,All,5–9 nights,263,952.00,805.40,7032,USD
+2026-12,HKT,Phuket,Asia,Round trip,All,10+ nights,833,955.00,819.20,7032,USD
+2026-12,HKT,Phuket,Asia,Round trip,Direct,All,16,,,7032,USD
+2026-12,HKT,Phuket,Asia,Round trip,Direct,5–9 nights,4,,,7032,USD
+2026-12,HKT,Phuket,Asia,Round trip,Direct,10+ nights,12,,,7032,USD
+2026-12,HKT,Phuket,Asia,Round trip,With stops,All,1141,957.00,819.00,7032,USD
+2026-12,HKT,Phuket,Asia,Round trip,With stops,2–4 nights,45,,,7032,USD
+2026-12,HKT,Phuket,Asia,Round trip,With stops,5–9 nights,259,953.00,808.60,7032,USD
+2026-12,HKT,Phuket,Asia,Round trip,With stops,10+ nights,821,955.00,821.00,7032,USD
+2026-12,HKT,Phuket,Asia,One way,All,All,680,496.00,417.00,7032,USD
+2026-12,HKT,Phuket,Asia,One way,Direct,All,7,,,7032,USD
+2026-12,HKT,Phuket,Asia,One way,With stops,All,673,496.00,417.00,7032,USD
+2026-12,BJS,Beijing,Asia,Round trip,All,All,373,1013.00,878.20,7142,USD
+2026-12,BJS,Beijing,Asia,Round trip,All,2–4 nights,31,,,7142,USD
+2026-12,BJS,Beijing,Asia,Round trip,All,5–9 nights,89,,,7142,USD
+2026-12,BJS,Beijing,Asia,Round trip,All,10+ nights,252,1017.00,878.10,7142,USD
+2026-12,BJS,Beijing,Asia,Round trip,With stops,All,373,1013.00,878.20,7142,USD
+2026-12,BJS,Beijing,Asia,Round trip,With stops,2–4 nights,31,,,7142,USD
+2026-12,BJS,Beijing,Asia,Round trip,With stops,5–9 nights,89,,,7142,USD
+2026-12,BJS,Beijing,Asia,Round trip,With stops,10+ nights,252,1017.00,878.10,7142,USD
+2026-12,BJS,Beijing,Asia,One way,All,All,293,486.00,400.40,7142,USD
+2026-12,BJS,Beijing,Asia,One way,With stops,All,293,486.00,400.40,7142,USD
+2026-12,TYO,Tokyo,Asia,Round trip,All,All,1326,1049.00,885.00,9204,USD
+2026-12,TYO,Tokyo,Asia,Round trip,All,2–4 nights,31,,,9204,USD
+2026-12,TYO,Tokyo,Asia,Round trip,All,5–9 nights,391,1040.00,894.00,9204,USD
+2026-12,TYO,Tokyo,Asia,Round trip,All,10+ nights,902,1052.50,883.10,9204,USD
+2026-12,TYO,Tokyo,Asia,Round trip,With stops,All,1326,1049.00,885.00,9204,USD
+2026-12,TYO,Tokyo,Asia,Round trip,With stops,2–4 nights,31,,,9204,USD
+2026-12,TYO,Tokyo,Asia,Round trip,With stops,5–9 nights,391,1040.00,894.00,9204,USD
+2026-12,TYO,Tokyo,Asia,Round trip,With stops,10+ nights,902,1052.50,883.10,9204,USD
+2026-12,TYO,Tokyo,Asia,One way,All,All,534,585.50,471.30,9204,USD
+2026-12,TYO,Tokyo,Asia,One way,With stops,All,534,585.50,471.30,9204,USD
+2026-12,BUE,Buenos Aires,South America,Round trip,All,All,330,1438.00,1291.90,12243,USD
+2026-12,BUE,Buenos Aires,South America,Round trip,All,2–4 nights,26,,,12243,USD
+2026-12,BUE,Buenos Aires,South America,Round trip,All,5–9 nights,67,,,12243,USD
+2026-12,BUE,Buenos Aires,South America,Round trip,All,10+ nights,234,1433.00,1287.10,12243,USD
+2026-12,BUE,Buenos Aires,South America,Round trip,With stops,All,330,1438.00,1291.90,12243,USD
+2026-12,BUE,Buenos Aires,South America,Round trip,With stops,2–4 nights,26,,,12243,USD
+2026-12,BUE,Buenos Aires,South America,Round trip,With stops,5–9 nights,67,,,12243,USD
+2026-12,BUE,Buenos Aires,South America,Round trip,With stops,10+ nights,234,1433.00,1287.10,12243,USD
+2026-12,BUE,Buenos Aires,South America,One way,All,All,309,795.00,652.60,12243,USD
+2026-12,BUE,Buenos Aires,South America,One way,With stops,All,309,795.00,652.60,12243,USD
+2026-12,DPS,Bali,Asia,Round trip,All,All,174,,,9619,USD
+2026-12,DPS,Bali,Asia,Round trip,All,2–4 nights,15,,,9619,USD
+2026-12,DPS,Bali,Asia,Round trip,All,5–9 nights,56,,,9619,USD
+2026-12,DPS,Bali,Asia,Round trip,All,10+ nights,103,,,9619,USD
+2026-12,DPS,Bali,Asia,Round trip,With stops,All,174,,,9619,USD
+2026-12,DPS,Bali,Asia,Round trip,With stops,2–4 nights,15,,,9619,USD
+2026-12,DPS,Bali,Asia,Round trip,With stops,5–9 nights,56,,,9619,USD
+2026-12,DPS,Bali,Asia,Round trip,With stops,10+ nights,103,,,9619,USD
+2026-12,DPS,Bali,Asia,One way,All,All,357,500.00,423.00,9619,USD
+2026-12,DPS,Bali,Asia,One way,With stops,All,357,500.00,423.00,9619,USD
