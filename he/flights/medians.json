@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checked_at": "2027-01-02T06:13:07.319342+00:00",
+  "checked_at": "2027-01-02T06:30:17.429400+00:00",
   "destinations": {
     "LCA": {
       "name": "לרנקה",
@@ -1317,7 +1317,7 @@
         "RT": {
           "trip_name": "הלוך־חזור",
           "trip_name_en": "round trip",
-          "observations": 1170,
+          "observations": 1171,
           "median": "802",
           "p10": "609",
           "median_text": "$802",
@@ -1371,11 +1371,11 @@
         "RT": {
           "trip_name": "הלוך־חזור",
           "trip_name_en": "round trip",
-          "observations": 1196,
+          "observations": 1197,
           "median": "934",
-          "p10": "799.5",
+          "p10": "798.6",
           "median_text": "$934",
-          "p10_text": "$800"
+          "p10_text": "$799"
         }
       }
     },
@@ -1479,9 +1479,9 @@
         "RT": {
           "trip_name": "הלוך־חזור",
           "trip_name_en": "round trip",
-          "observations": 618,
+          "observations": 619,
           "median": "398",
-          "p10": "346.7",
+          "p10": "346.8",
           "median_text": "$398",
           "p10_text": "$347"
         }
@@ -1713,7 +1713,7 @@
         "OW": {
           "trip_name": "הלוך בלבד",
           "trip_name_en": "one way",
-          "observations": 408,
+          "observations": 409,
           "median": "118",
           "p10": "91",
           "median_text": "$118",
@@ -1884,8 +1884,8 @@
         "RT": {
           "trip_name": "הלוך־חזור",
           "trip_name_en": "round trip",
-          "observations": 645,
-          "median": "251",
+          "observations": 646,
+          "median": "250.5",
           "p10": "148",
           "median_text": "$251",
           "p10_text": "$148"
